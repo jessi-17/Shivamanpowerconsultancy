@@ -7,9 +7,9 @@ import Testimonials from "@/components/own/Testimonials";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: { absolute: "Best Travel Agent & Immigration Office in Nakodar | Since 2002" },
+  title: { absolute: "Travel Agent & Manpower Consultancy in Nakodar | Since 2002" },
   description:
-    "Best travel agent & immigration office in Nakodar — govt-licensed (RA B-1794), 20+ years. Romania, Schengen, Poland, UAE, Croatia, Saudi & Qatar visas, work permits & overseas recruitment from Nakodar, Punjab.",
+    "Travel agent, immigration office & manpower consultancy in Nakodar since 2002. Govt-licensed (RA B-1794). Work visas for Romania, Poland, UAE, Saudi & Schengen.",
   keywords: [
     "travel agent in nakodar",
     "travel agent nakodar",
@@ -36,13 +36,16 @@ export const metadata: Metadata = {
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "TravelAgency", "EmploymentAgency"],
+  // Same @id as the site-wide business in app/layout.tsx, so search engines
+  // treat this as extra detail about one business, not a second one.
+  "@id": "https://shivatravelconsultant.in/#organization",
   name: "Shiva Travel & Manpower Consultants",
   description:
     "Government licensed immigration office and overseas recruitment agency in Nakodar, Punjab. Specializing in Romania, Schengen, Poland, UAE, Croatia, Saudi Arabia & Qatar visas since 2002.",
-  url: "https://shivatravelconsultant.in/nakodar",
+  url: "https://shivatravelconsultant.in",
   telephone: "+91-9814820432",
   image: "https://shivatravelconsultant.in/shiva-manpower-nakodar-office-punjab.webp",
-  priceRange: "Affordable (Minimal & Transparent Charges)",
+  priceRange: "Minimal & transparent charges",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Golden Avenue, Near Sukhjeet Hospital, Jalandhar Road",
@@ -67,9 +70,6 @@ const localBusinessJsonLd = {
     opens: "09:00",
     closes: "18:30",
   },
-  sameAs: [
-    "https://shivatravelconsultant.in",
-  ],
 };
 
 const visaServices = [
@@ -99,22 +99,22 @@ const stats = [
 ];
 
 const trustReasons = [
-  { title: "Walk-in Office on Your Doorstep", desc: "Golden Avenue, Jalandhar Road — within 5“10 minutes of most Nakodar mohallas. 1 km from Nakodar Bus Stand, 2 km from Nakodar Railway Station. Your hometown RA agency — no need to travel to Jalandhar or Chandigarh." },
-  { title: "Only Govt-Licensed RA Inside Nakodar City", desc: "Other agents you may see in Nakodar are unlicensed sub-agents who refer your case to bigger agencies in Jalandhar/Chandigarh — adding hidden commission. We are the only MEA-licensed (RA B-1794) agency physically operating from inside Nakodar." },
-  { title: "Walk-In Without Appointment", desc: "Bring your family, parents, friends — no need to call ahead. Sit with our team 30“45 minutes, ask everything, no commitment. Open Mon“Sat 9 AM“6:30 PM even during peak season." },
+  { title: "Walk-in Office on Your Doorstep", desc: "Golden Avenue, Jalandhar Road — within 5–10 minutes of most Nakodar mohallas. 1 km from Nakodar Bus Stand, 2 km from Nakodar Railway Station. Your hometown RA agency — no need to travel to Jalandhar or Chandigarh." },
+  { title: "Govt-Licensed RA Office Inside Nakodar City", desc: "Some offices that advertise overseas jobs are not licensed themselves and pass your case to a bigger agency, adding commission. We hold our own MEA licence (RA B-1794) and handle your case ourselves from our Golden Avenue office. Check any agent's licence on emigrate.gov.in before you pay." },
+  { title: "Walk-In Without Appointment", desc: "Bring your family, parents, friends — no need to call ahead. Sit with our team 30–45 minutes, ask everything, no commitment. Open Mon–Sat 9 AM–6:30 PM even during peak season." },
   { title: "24 Years of Nakodar Reputation", desc: "Tarsem Lal sir founded Shiva Travel in Nakodar in 2002. Almost every Nakodar family has visited our office, or knows a worker we've placed abroad. Local accountability — we live and work in this same neighbourhood." },
-  { title: "Direct Employer Contact — No Middlemen", desc: "From our Nakodar office we directly call employers in UAE, Saudi, Qatar, Poland, Romania, Croatia. No middleman agent, no sub-agent commission, no false promises that other Nakodar agents make. Direct contracts, direct visa stamping." },
-  { title: "Honest Free Consultation", desc: "Bring just an ID and any work certificate. We assess your profile in 30“45 minutes for free. If you genuinely qualify for an opening, we explain the next steps. If not, we tell you straight — no false hopes, no deposit pressure." },
+  { title: "Direct Employer Contact — No Middlemen", desc: "From our Nakodar office we directly call employers in UAE, Saudi, Qatar, Poland, Romania, Croatia. No middleman agent, no sub-agent commission, no false promises. Direct contracts, direct visa stamping." },
+  { title: "Honest Free Consultation", desc: "Bring just an ID and any work certificate. We assess your profile in 30–45 minutes for free. If you genuinely qualify for an opening, we explain the next steps. If not, we tell you straight — no false hopes, no deposit pressure." },
 ];
 
 const faqs = [
   { q: "Where exactly is your Nakodar office located?", a: "Shiva Travel & Manpower Consultants is at Golden Avenue, near Sukhjeet Hospital, Jalandhar Road, Nakodar — PIN 144040. We are 1 km from Nakodar Bus Stand (5 minutes walk) and 2 km from Nakodar Railway Station. Look for the blue Shiva Travel signboard." },
-  { q: "Can I walk in without an appointment from Nakodar?", a: "Yes — most of our Nakodar visitors are walk-ins. Open Monday to Saturday, 9 AM to 6:30 PM. The least busy times are 10 AM“12 PM and 3 PM“5 PM. Bring your family, friends, or anyone you want to consult with. No appointment, no charges for first consultation." },
-  { q: "Is Shiva Travel the only government-licensed agency in Nakodar?", a: "Yes — we are the only MEA-licensed Recruiting Agent (RA B-1794) physically operating from Nakodar city. There are unlicensed Nakodar agents who advertise overseas jobs but actually sub-agent through bigger Jalandhar/Chandigarh agencies, adding hidden commission. We deal directly with employers, fully licensed, fully transparent. Verify at emigrate.gov.in." },
+  { q: "Can I walk in without an appointment from Nakodar?", a: "Yes — most of our Nakodar visitors are walk-ins. Open Monday to Saturday, 9 AM to 6:30 PM. The least busy times are 10 AM–12 PM and 3 PM–5 PM. Bring your family, friends, or anyone you want to consult with. No appointment, no charges for first consultation." },
+  { q: "Is Shiva Travel a government-licensed agency based in Nakodar?", a: "Yes. We hold our own MEA Recruiting Agent licence (RA B-1794) and have worked from our office on Golden Avenue, Jalandhar Road, Nakodar since 2002. Some agents advertise overseas jobs without a licence and pass cases to bigger agencies, adding commission. We deal with employers directly. Before paying any agent, check that their licence shows as Active on emigrate.gov.in." },
   { q: "Can I get a Romania, Poland or Schengen visa from your Nakodar office?", a: "Yes. We process Romania, Poland, Croatia, Schengen and all major European work visas entirely from our Nakodar office — including documentation, skill testing, embassy appointments. No need to travel to Delhi or Chandigarh for European visa processing." },
   { q: "What are the fees for overseas recruitment from Nakodar?", a: "Service charges are written on a notice board in our Nakodar office. Every cost — application, GAMCA medical, visa, ticket — is explained upfront before any deposit. Charges follow Indian government regulations. No surprise deductions, no hidden commissions." },
-  { q: "How do I contact Shiva Travel in Nakodar?", a: "Call +91 98148-20432 or WhatsApp +91 98153-58832. Our Nakodar office on Golden Avenue is open Mon“Sat 9 AM“6:30 PM for walk-in consultations. You can also email us at info@shivatravelconsultant.in." },
-  { q: "How long does the visa process take from Nakodar?", a: "Gulf countries (UAE, Saudi, Qatar, Kuwait): 30“60 days. Europe (Poland 75 days, Romania 90 days, Croatia 90 days). We track every case from our Nakodar office and update you on WhatsApp at each stage." },
+  { q: "How do I contact Shiva Travel in Nakodar?", a: "Call +91 98148-20432 or WhatsApp +91 98153-58832. Our Nakodar office on Golden Avenue is open Mon–Sat 9 AM–6:30 PM for walk-in consultations. You can also email us at info@shivatravelconsultant.in." },
+  { q: "How long does the visa process take from Nakodar?", a: "Gulf countries (UAE, Saudi, Qatar, Kuwait): 30–60 days. Europe (Poland 75 days, Romania 90 days, Croatia 90 days). We track every case from our Nakodar office and update you on WhatsApp at each stage." },
   { q: "Is Shiva Travel & Manpower Consultants a genuine agency in Nakodar?", a: "Yes — we hold RA License B-1794/PUN/PER/100/5/10094/2022 from the Ministry of External Affairs, valid through June 2027. We are E-Migrate registered, ALMRA Punjab members, and operating from Nakodar since 2002. Verify our license on the official eMigrate.gov.in portal." },
 ];
 
@@ -211,7 +211,7 @@ export default function NakodarPage() {
             <div style={{ textAlign: "center", marginBottom: 56 }}>
               <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.75rem, 3vw, 2.25rem)", fontWeight: 700, color: "#0b1c30", marginBottom: 12 }}>Why Nakodar Trusts Shiva Travel & Manpower Consultants</h2>
               <p style={{ fontFamily: "var(--font-body)", fontSize: 16, color: "#43474d", lineHeight: 1.7, maxWidth: 640, margin: "0 auto" }}>
-                The only government-licensed immigration office based in Nakodar with 20+ years of proven results.
+                A government-licensed (RA B-1794) immigration office based in Nakodar, with 20+ years of proven results.
               </p>
             </div>
 

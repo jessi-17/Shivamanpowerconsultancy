@@ -10,9 +10,9 @@ const Testimonials = dynamic(() => import("@/components/own/Testimonials"));
 const ClientVideos = dynamic(() => import("@/components/own/ClientVideos"));
 
 export const metadata: Metadata = {
-  title: { absolute: "5,000+ Placed Abroad — Success Stories | Shiva Travel Punjab" },
+  title: { absolute: "Success Stories – 5,000+ Workers Placed Abroad" },
   description:
-    "Real success stories from 5,000+ workers placed overseas by Punjab's best govt-licensed recruitment agency. Testimonials from UAE, Saudi Arabia, Qatar, Kuwait, Poland & Romania — 20+ years of placements from Nakodar.",
+    "Stories from 5,000+ workers placed in UAE, Saudi Arabia, Qatar, Kuwait, Poland & Romania by a govt-licensed Punjab recruitment agency, since 2002.",
   alternates: { canonical: "/success-stories" },
 };
 

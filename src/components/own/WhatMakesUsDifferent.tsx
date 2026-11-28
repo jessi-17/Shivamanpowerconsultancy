@@ -78,7 +78,7 @@ export default function WhatMakesUsDifferent() {
           >
             <Image
               src="/shiva-manpower-nakodar-office-punjab.webp"
-              alt="Shiva Manpower Consultants Nakodar office"
+              alt="Shiva Travel & Manpower Consultants Nakodar office"
               fill
               sizes="(max-width: 640px) 100vw, 45vw"
               loading="lazy"
@@ -141,7 +141,7 @@ export default function WhatMakesUsDifferent() {
               marginBottom: 20,
             }}
           >
-            What Makes Shiva Manpower<br />
+            What Makes Shiva Travel &amp; Manpower<br />
             Consultants in Nakodar &amp; Jalandhar<br />
             Different?
           </h2>
@@ -158,7 +158,7 @@ export default function WhatMakesUsDifferent() {
             }}
           >
             India has hundreds of recruitment agents. Most operate without proper licensing,
-            charge hidden fees, and vanish after collecting money. Shiva Manpower Consultants has
+            charge hidden fees, and vanish after collecting money. Shiva Travel & Manpower Consultants has
             built its reputation over 20 years by doing the exact opposite.
           </p>
 
@@ -243,7 +243,7 @@ export default function WhatMakesUsDifferent() {
               e.currentTarget.style.boxShadow = "none";
             }}
           >
-            Talk to Our Team â†’
+            Talk to Our Team →
           </a>
         </div>
       </div>

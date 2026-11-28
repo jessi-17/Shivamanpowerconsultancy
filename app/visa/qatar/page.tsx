@@ -7,9 +7,9 @@ import RelatedVisas from "@/components/own/RelatedVisas";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Qatar Visa & Work Permit in Nakodar | Shiva Travel Consultants",
+  title: "Qatar Visa & Work Permit in Nakodar",
   description:
-    "Get Qatar work visa and work permit through Shiva Travel & Manpower Consultants, Nakodar. GAMCA medical, attestation, and complete visa processing. Licensed recruitment RA B-1794.",
+    "Qatar work visa & work permit from Nakodar, Punjab. GAMCA medical, attestation and complete visa processing. Licensed recruitment agency RA B-1794.",
   keywords: [
     "qatar visa nakodar",
     "qatar work visa Punjab",
@@ -110,7 +110,7 @@ export default function QatarVisa() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([
           { name: "Home", href: "/" },
-          { name: "Visa Services", href: "/visa" },
+          { name: "Visa Services", href: "/services" },
           { name: "Qatar Visa", href: "/visa/qatar" },
         ])) }}
       />
@@ -135,7 +135,7 @@ export default function QatarVisa() {
             { num: "0%", label: "Income Tax" },
             { num: "Highest", label: "Gulf Min. Wage" },
           ]}
-          image={{ src: "/shiva-manpower-nakodar-office-punjab.webp", alt: "Qatar visa services at Shiva Travel Consultants Nakodar" }}
+          image={{ src: "/shiva-manpower-nakodar-office-punjab.webp", alt: "Qatar visa services at Shiva Travel & Manpower Consultants Nakodar" }}
           imageSeal={{ title: "Qatar Visa Specialist", subtitle: "Work Visa · GAMCA · Attestation · QID" }}
           microChip={{ value: "0%", label: "Income Tax" }}
         />
@@ -238,7 +238,7 @@ export default function QatarVisa() {
                 Our streamlined 6-step process takes you from consultation to arrival in Doha. We handle GAMCA medical, attestation, E-Migrate, and contract verification so you can focus on your new career.
               </p>
               <div style={{ position: "relative", borderRadius: 16, overflow: "hidden", aspectRatio: "4/3" }}>
-                <Image src="/shiva-manpower-nakodar-office-punjab.webp" alt="Qatar visa processing at Shiva Travel Consultants" fill sizes="(max-width: 768px) 100vw, 40vw" style={{ objectFit: "cover" }} />
+                <Image src="/shiva-manpower-nakodar-office-punjab.webp" alt="Qatar visa processing at Shiva Travel & Manpower Consultants" fill sizes="(max-width: 768px) 100vw, 40vw" style={{ objectFit: "cover" }} />
               </div>
             </div>
 

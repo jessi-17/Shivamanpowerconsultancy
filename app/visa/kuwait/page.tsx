@@ -7,9 +7,9 @@ import RelatedVisas from "@/components/own/RelatedVisas";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Kuwait Visa & Work Permit in Nakodar | Shiva Travel Consultants",
+  title: "Kuwait Visa & Work Permit in Nakodar",
   description:
-    "Get Kuwait work visa (Visa 18, Visa 20) and work permit through Shiva Travel & Manpower Consultants, Nakodar. GAMCA medical, attestation, and complete visa processing. Licensed recruitment RA B-1794.",
+    "Kuwait work visa (Visa 18, Visa 20) & work permit from Nakodar, Punjab. GAMCA medical, attestation and full visa processing. Licensed agency RA B-1794.",
   keywords: [
     "kuwait visa nakodar",
     "kuwait work visa Punjab",
@@ -111,7 +111,7 @@ export default function KuwaitVisa() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([
           { name: "Home", href: "/" },
-          { name: "Visa Services", href: "/visa" },
+          { name: "Visa Services", href: "/services" },
           { name: "Kuwait Visa", href: "/visa/kuwait" },
         ])) }}
       />
@@ -136,7 +136,7 @@ export default function KuwaitVisa() {
             { num: "0%", label: "Income Tax" },
             { num: "Oil & Gas", label: "High Demand" },
           ]}
-          image={{ src: "/shiva-manpower-nakodar-office-punjab.webp", alt: "Kuwait visa services at Shiva Travel Consultants Nakodar" }}
+          image={{ src: "/shiva-manpower-nakodar-office-punjab.webp", alt: "Kuwait visa services at Shiva Travel & Manpower Consultants Nakodar" }}
           imageSeal={{ title: "Kuwait Visa Specialist", subtitle: "Visa 18 & 20 · GAMCA · Attestation" }}
           microChip={{ value: "0%", label: "Income Tax" }}
         />
@@ -239,7 +239,7 @@ export default function KuwaitVisa() {
                 Our streamlined 6-step process takes you from consultation to arrival in Kuwait. We handle GAMCA medical, attestation, E-Migrate, and contract verification for Visa 18 and Visa 20 applications.
               </p>
               <div style={{ position: "relative", borderRadius: 16, overflow: "hidden", aspectRatio: "4/3" }}>
-                <Image src="/shiva-manpower-nakodar-office-punjab.webp" alt="Kuwait visa processing at Shiva Travel Consultants" fill sizes="(max-width: 768px) 100vw, 40vw" style={{ objectFit: "cover" }} />
+                <Image src="/shiva-manpower-nakodar-office-punjab.webp" alt="Kuwait visa processing at Shiva Travel & Manpower Consultants" fill sizes="(max-width: 768px) 100vw, 40vw" style={{ objectFit: "cover" }} />
               </div>
             </div>
 

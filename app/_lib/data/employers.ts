@@ -1,7 +1,7 @@
 export const employerStats = [
   { num: "5,000+", label: "Workers Deployed" },
   { num: "12+", label: "Countries Served" },
-  { num: "25+", label: "Years Experience" },
+  { num: "20+", label: "Years Experience" },
   { num: "98%", label: "Retention Rate" },
 ];
 

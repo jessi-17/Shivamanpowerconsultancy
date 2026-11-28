@@ -6,9 +6,10 @@ import SalaryCalcCTA from "@/components/own/SalaryCalcCTA";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Jobs in Poland | Factory, Construction & Warehouse Work for Indians",
+  title: { absolute: "Jobs in Poland | Factory, Construction & Warehouse Work for Indians" },
   description:
-    "Find factory, construction, and warehouse jobs in Poland. EU work permit with Schengen access and path to PR. Poland work permit agent in Punjab. Government licensed recruitment. No hidden fees.",
+    "Factory, construction & warehouse jobs in Poland for Indian workers. EU work permit with Schengen access. Govt-licensed agent in Punjab. No hidden fees.",
+  alternates: { canonical: "/jobs/poland" },
 };
 
 const jobCategories = [
@@ -96,7 +97,7 @@ export default function JobsInPoland() {
           primaryCta={{ label: "Apply Now — It's Free", href: "/contactus" }}
           stats={[
             { num: "500+", label: "Placed in Poland" },
-            { num: "PLN 4“7K", label: "Avg Monthly" },
+            { num: "PLN 4–7K", label: "Avg Monthly" },
             { num: "5 yrs", label: "Path to PR" },
           ]}
           image={{ src: "/poland-jobs-shiva-manpower.webp", alt: "Poland job opportunities for Indian workers" }}
@@ -189,7 +190,7 @@ export default function JobsInPoland() {
               </p>
               <div style={{ padding: "16px 20px", backgroundColor: "#991b1b", borderRadius: 12 }}>
                 <div style={{ fontFamily: "var(--font-body)", fontSize: 12, fontWeight: 700, color: "#fca5a5", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 4 }}>Monthly Savings</div>
-                <div style={{ fontFamily: "var(--font-display)", fontSize: 28, fontWeight: 800, color: "#fff" }}>€500“€1,000</div>
+                <div style={{ fontFamily: "var(--font-display)", fontSize: 28, fontWeight: 800, color: "#fff" }}>€500–€1,000</div>
                 <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(255,255,255,0.6)" }}>sent home monthly due to low cost of living</div>
               </div>
             </div>
@@ -273,7 +274,7 @@ export default function JobsInPoland() {
               Ready to Start Your<br />Career in Poland?
             </h2>
             <p style={{ fontFamily: "var(--font-body)", fontSize: 16, color: "rgba(255,255,255,0.6)", lineHeight: 1.7, marginBottom: 36, maxWidth: 480, margin: "0 auto 36px" }}>
-              Walk in to our office at Golden Avenue, Nakodar or call us today. No fees. No hidden charges. Government licensed recruitment.
+              Walk in to our office at Golden Avenue, Nakodar or call us today. Minimal, transparent charges. No hidden fees. Government licensed recruitment.
             </p>
             <div style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
               <Link href="/contactus" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "#ffffff", color: "#991b1b", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>

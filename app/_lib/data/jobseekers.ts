@@ -38,8 +38,8 @@ export const popularDestinations = [
 
 export const jobSeekerBenefits = [
   {
-    title: "Zero Fees",
-    desc: "We never charge candidates. Our services are 100% free for job seekers.",
+    title: "Transparent Charges",
+    desc: "Minimal & transparent charges, explained upfront, with no hidden fees.",
   },
   {
     title: "Verified Employers",

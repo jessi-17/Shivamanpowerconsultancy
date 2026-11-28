@@ -9,9 +9,9 @@ import CityTrustGrid from "@/components/own/CityTrustGrid";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Manpower Consultancy Near Kapurthala | Shiva Travel & Manpower Consultants",
+  title: { absolute: "Manpower Consultancy & Travel Agent near Kapurthala" },
   description:
-    "Looking for overseas jobs from Kapurthala? Shiva Travel & Manpower Consultants — government licensed (RA B-1794), 25+ years experience. Jobs in Dubai, Saudi Arabia, Qatar, Poland, Romania. Zero candidate fees. Office near Kapurthala on Jalandhar Road, Nakodar.",
+    "Overseas jobs from Kapurthala through a govt-licensed agency (RA B-1794). Dubai, Saudi, Qatar, Poland & Romania. Minimal, transparent fees. Office in Nakodar.",
   keywords: [
     "manpower consultancy Kapurthala",
     "overseas recruitment agency Kapurthala",
@@ -29,27 +29,17 @@ export const metadata: Metadata = {
   },
 };
 
+// The business itself is described once, site-wide, in app/layout.tsx
+// (@id #organization). This page describes the service offered to Kapurthala.
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "EmploymentAgency",
-  name: "Shiva Travel & Manpower Consultants — Kapurthala Region",
+  "@type": "Service",
+  name: "Overseas recruitment & work visa services for Kapurthala",
+  serviceType: "Overseas recruitment",
   description:
     "Government licensed overseas recruitment agency serving Kapurthala, Punjab. Specializing in Gulf & European placements since 2002.",
   url: "https://shivatravelconsultant.in/kapurthala",
-  telephone: "+91-9814820432",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Golden Avenue, Near Sukhjeet Hospital, Jalandhar Road",
-    addressLocality: "Nakodar",
-    addressRegion: "Punjab",
-    postalCode: "144040",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 31.12,
-    longitude: 75.47,
-  },
+  provider: { "@id": "https://shivatravelconsultant.in/#organization" },
   areaServed: {
     "@type": "City",
     name: "Kapurthala",
@@ -67,14 +57,14 @@ const destinations = [
 ];
 
 const stats = [
-  { value: "25+", label: "Years Experience" },
+  { value: "20+", label: "Years Experience" },
   { value: "5,000+", label: "Workers Placed" },
   { value: "20+", label: "Countries" },
-  { value: "Zero", label: "Fees Charged" },
+  { value: "No", label: "Hidden Fees" },
 ];
 
 const trustReasons = [
-  { title: "30 Minutes from Kapurthala Bus Stand", desc: "Our Nakodar office is 22 km from Kapurthala city via the Kapurthala“Nakodar road. Direct Punjab Roadways buses every 30 minutes (₹35, 30 min). Many Kapurthala families come on Saturday afternoons after visiting Sultanpur Lodhi gurdwara." },
+  { title: "30 Minutes from Kapurthala Bus Stand", desc: "Our Nakodar office is 22 km from Kapurthala city via the Kapurthala–Nakodar road. Direct Punjab Roadways buses every 30 minutes (₹35, 30 min). Many Kapurthala families come on Saturday afternoons after visiting Sultanpur Lodhi gurdwara." },
   { title: "Sultanpur Lodhi & Bholath Families Welcome", desc: "We have placed 800+ workers from Kapurthala district — Sultanpur Lodhi, Bholath, Begowal, Phagwara Road. Religious-minded families value our transparent practice — no false promises, just honest assessments and verifiable license." },
   { title: "Engineering & Technical Diploma Specialty", desc: "Kapurthala has Punjab's railway coach factory legacy and engineering colleges (PLSEI etc). Workers with technical diplomas or engineering background match Romania and Poland skilled-worker shortlists perfectly. Tell us your training, we map the right country." },
   { title: "Govt-Licensed RA B-1794", desc: "MEA-issued, ALMRA Punjab member. Verifiable on emigrate.gov.in portal. License valid through June 2027 — search for our agency name directly on the official site to confirm." },
@@ -112,7 +102,7 @@ export default function KapurthalaPage() {
           ]}
           image={{ src: "/shiva-manpower-nakodar-office-punjab.webp", alt: "Shiva Travel Manpower Consultants office near Kapurthala" }}
           imageSeal={{ title: "Walk-in from Kapurthala", subtitle: "15 mins to Nakodar office" }}
-          microChip={{ value: "4.9â˜…", label: "200+ Reviews" }}
+          microChip={{ value: "4.7★", label: "43 Reviews" }}
         />
 
         {/* ===== STATS BAR — floating overlap card ===== */}
@@ -130,7 +120,7 @@ export default function KapurthalaPage() {
             <div style={{ textAlign: "center", marginBottom: 56 }}>
               <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.75rem, 3vw, 2.25rem)", fontWeight: 700, color: "#0b1c30", marginBottom: 12 }}>Why Families from Kapurthala Trust Shiva Travel</h2>
               <p style={{ fontFamily: "var(--font-body)", fontSize: 16, color: "#43474d", lineHeight: 1.7, maxWidth: 640, margin: "0 auto" }}>
-                Government licensed, zero fees, and decades of proven results for the Doaba region.
+                Government licensed, minimal & transparent charges, and two decades of proven results for the Doaba region. We also handle tourist and visit visas, passports and document attestation from the same office.
               </p>
             </div>
 
@@ -201,7 +191,7 @@ export default function KapurthalaPage() {
               </a>
             </div>
             <p style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "rgba(255,255,255,0.35)", marginTop: 24 }}>
-              Government Licensed | RA B-1794 | Zero Candidate Fees
+              Government Licensed | RA B-1794 | Transparent Charges
             </p>
           </div>
         </section>

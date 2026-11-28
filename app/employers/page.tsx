@@ -13,9 +13,9 @@ const Testimonials = dynamic(() => import("@/components/own/Testimonials"));
 const EmployerInquiryForm = dynamic(() => import("@/components/own/EmployerInquiryForm"));
 
 export const metadata: Metadata = {
-  title: "For Employers – Hire Skilled Workers from India | Shiva Manpower Consultants",
+  title: { absolute: "Hire Skilled Workers from India – For Employers" },
   description:
-    "Partner with Shiva Travel & Manpower Consultants to source pre-screened, skilled workers from India. Government-licensed (MEA), 25+ years experience, 5,000+ workers deployed across 12+ countries. Zero compliance issues.",
+    "Hire pre-screened skilled workers from India through a govt-licensed (MEA) recruitment agency. 20+ years, 5,000+ workers deployed across 12+ countries.",
   keywords: [
     "hire workers from India",
     "Indian manpower supplier",
@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     canonical: "/employers",
   },
   openGraph: {
-    title: "For Employers – Hire Skilled Workers from India | Shiva Manpower Consultants",
-    description: "Government-licensed recruitment agency supplying pre-screened skilled workers from India. 25+ years, 5,000+ deployments, zero compliance issues.",
+    title: "For Employers – Hire Skilled Workers from India | Shiva Travel & Manpower Consultants",
+    description: "Government-licensed recruitment agency supplying pre-screened skilled workers from India. 20+ years, 5,000+ deployments, zero compliance issues.",
     url: "https://shivatravelconsultant.in/employers",
     type: "website",
   },

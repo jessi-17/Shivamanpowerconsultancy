@@ -6,9 +6,9 @@ import RelatedServices from "@/components/own/RelatedServices";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Embassy Coordination & Visa Stamping | Nakodar & Jalandhar | Shiva Travel",
+  title: { absolute: "Embassy Coordination & Visa Stamping | Nakodar & Jalandhar" },
   description:
-    "Embassy coordination and visa stamping services from Nakodar, Jalandhar. We manage embassy appointments, document submissions, visa stamping for UAE, Saudi Arabia, Qatar, Kuwait, Poland, Romania embassies. Licensed agency RA B-1794.",
+    "Embassy appointments, document submission and visa stamping for UAE, Saudi, Qatar, Kuwait, Poland & Romania, handled from Nakodar. Licensed agency RA B-1794.",
   keywords: [
     "embassy coordination nakodar",
     "visa stamping services jalandhar",

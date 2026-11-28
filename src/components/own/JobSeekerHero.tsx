@@ -45,7 +45,7 @@ export default function JobSeekerHero() {
       {/* Background */}
       <div style={{ position: "absolute", inset: 0, zIndex: 0 }}>
         <Image
-          src="/shiva-manpower-overseas-jobs-hero.webp" alt="Punjab job seekers placed in Gulf and Europe jobs by Shiva Manpower Consultants" fill priority sizes="100vw"
+          src="/shiva-manpower-overseas-jobs-hero.webp" alt="Punjab job seekers placed in Gulf and Europe jobs by Shiva Travel & Manpower Consultants" fill priority sizes="100vw"
           style={{ objectFit: "cover", objectPosition: "center 30%", opacity: 0.25, mixBlendMode: "overlay" }}
         />
       </div>
@@ -109,7 +109,7 @@ export default function JobSeekerHero() {
           >
             Join thousands of workers from Punjab who found premium jobs in Dubai, Saudi Arabia,
             Qatar, Poland &amp; Europe through Shiva Travel &amp; Manpower Consultants.
-            Government-licensed, zero fees, complete support.
+            Government-licensed, transparent charges, complete support.
           </p>
 
           {/* CTA Buttons */}

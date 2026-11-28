@@ -6,9 +6,9 @@ import SalaryCalcCTA from "@/components/own/SalaryCalcCTA";
 import RelatedVisas from "@/components/own/RelatedVisas";
 
 export const metadata: Metadata = {
-  title: "Romania Visa & Work Permit in Nakodar | Shiva Travel Consultants",
+  title: "Romania Visa & Work Permit in Nakodar",
   description:
-    "Apply for Romania visa and work permit from Nakodar, Punjab. Shiva Travel & Manpower Consultants — government licensed Romania visa agent. EU work permit, document attestation, embassy appointment. No hidden fees.",
+    "Romania visa & work permit from Nakodar, Punjab. Govt-licensed Romania visa agent: EU work permit, attestation and embassy appointment. No hidden fees.",
   keywords:
     "romania visa nakodar, romania work permit Punjab, romania visa consultant nakodar, romania visa agent, romania work visa from India, EU work permit nakodar",
   alternates: {
@@ -121,7 +121,7 @@ export default function RomaniaVisaPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([
           { name: "Home", href: "/" },
-          { name: "Visa Services", href: "/visa" },
+          { name: "Visa Services", href: "/services" },
           { name: "Romania Visa", href: "/visa/romania" },
         ])) }}
       />
@@ -176,7 +176,7 @@ export default function RomaniaVisaPage() {
 
             <div style={{ flex: "1 1 440px", minWidth: 0, position: "relative" }}>
               <div style={{ position: "relative", borderRadius: 16, overflow: "hidden", aspectRatio: "4/3" }}>
-                <Image src="/romania-jobs-shiva-manpower.webp" alt="Romania visa and work permit services — Shiva Travel Consultants Nakodar" fill sizes="(max-width: 768px) 100vw, 50vw" style={{ objectFit: "cover" }} priority />
+                <Image src="/romania-jobs-shiva-manpower.webp" alt="Romania visa and work permit services — Shiva Travel & Manpower Consultants Nakodar" fill sizes="(max-width: 768px) 100vw, 50vw" style={{ objectFit: "cover" }} priority />
               </div>
               <div style={{ position: "absolute", bottom: -20, right: 24, backgroundColor: "#1e40af", borderRadius: 12, padding: "20px 28px", boxShadow: "0 8px 32px rgba(0,12,47,0.3)" }}>
                 <div style={{ fontFamily: "var(--font-display)", fontSize: 28, fontWeight: 800, color: "#fff", lineHeight: 1 }}>500+</div>

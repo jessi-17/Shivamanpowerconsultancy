@@ -1,0 +1,158 @@
+.footer {
+  background: #0c2a5b;
+  color: rgba(255, 255, 255, 0.78);
+  font-family: var(--font-body);
+  font-size: 14px;
+}
+.inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 44px 32px 24px;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+.brand {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.logo {
+  flex-shrink: 0;
+  display: block;
+  background: #fff;
+  border-radius: 10px;
+  padding: 5px;
+}
+.logo img {
+  display: block;
+}
+.name {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 4px;
+}
+.tag {
+  margin: 0;
+  max-width: 560px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.75);
+}
+.socials {
+  display: flex;
+  gap: 8px;
+}
+.socials a {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: background-color 150ms;
+}
+.socials a:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+.more {
+  margin-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+.more summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+}
+.more summary::-webkit-details-marker {
+  display: none;
+}
+.more summary svg {
+  transition: transform 200ms;
+  flex-shrink: 0;
+}
+.more[open] summary svg {
+  transform: rotate(180deg);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 24px;
+  padding: 4px 0 24px;
+}
+.groupTitle {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+}
+.grid ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.grid a {
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+}
+.grid a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding-top: 20px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.65);
+}
+.bottom a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+}
+.logo:focus-visible,
+.socials a:focus-visible,
+.more summary:focus-visible,
+.grid a:focus-visible,
+.bottom a:focus-visible {
+  outline: 3px solid #ff8a8a;
+  outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+  .inner {
+    padding: 36px 18px 96px; /* room for the floating WhatsApp bubble */
+  }
+  .top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .brand {
+    align-items: flex-start;
+  }
+  .bottom {
+    flex-direction: column;
+  }
+}

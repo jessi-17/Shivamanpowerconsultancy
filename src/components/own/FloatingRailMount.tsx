@@ -25,6 +25,10 @@ export default function FloatingRailMount() {
   // Hidden on admin and the immersive /offer page
   if (pathname.startsWith("/admin") || pathname.startsWith("/offer")) return null;
 
+  // The /homedemo redesign shows the desktop poster rail (starting below its
+  // taller two-row header) but not the mobile social-proof toast.
+  const isDemo = pathname === "/homedemo";
+
   return (
     <>
       {/* Desktop: fixed sidebar rail (hidden below 1400px via CSS) */}
@@ -33,7 +37,7 @@ export default function FloatingRailMount() {
         style={{
           position: "fixed",
           right: 16,
-          top: 100,
+          top: isDemo ? 184 : 100,
           width: 200,
           zIndex: 5,
           pointerEvents: nearFooter ? "none" : "auto",
@@ -46,9 +50,11 @@ export default function FloatingRailMount() {
       </div>
 
       {/* Mobile: bottom-left social proof toast (hidden above 768px via CSS) */}
-      <div className="social-proof-wrapper">
-        <MobileSocialProofToast />
-      </div>
+      {!isDemo && (
+        <div className="social-proof-wrapper">
+          <MobileSocialProofToast />
+        </div>
+      )}
     </>
   );
 }

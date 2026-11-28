@@ -160,7 +160,7 @@ export default function MobileVisitUs() {
                 {HOURS}
               </p>
               <p style={{ fontFamily: "var(--font-body)", fontSize: 11, color: "#16a34a", fontWeight: 600 }}>
-                â— Currently open
+                ● Currently open
               </p>
             </div>
           </div>

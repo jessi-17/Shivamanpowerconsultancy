@@ -62,9 +62,12 @@ export default function RelatedVisas({ currentSlug }: { currentSlug: VisaSlug })
           ))}
         </div>
 
-        <div style={{ textAlign: "center", marginTop: 32 }}>
+        <div style={{ textAlign: "center", marginTop: 32, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "12px 28px" }}>
           <Link href="/punjab" style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "#0052dc", textDecoration: "none" }}>
             See all visa services for Punjab &rarr;
+          </Link>
+          <Link href="/guides/work-visa-comparison" style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "#0052dc", textDecoration: "none" }}>
+            Compare work visas: Romania, Poland, UAE, Saudi &rarr;
           </Link>
         </div>
       </div>

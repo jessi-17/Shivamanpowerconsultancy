@@ -163,7 +163,8 @@ export default function Navbar() {
   }, [pathname]);
 
   // Admin pages render their own toolbar; hide the public navbar there.
-  if (pathname.startsWith("/admin")) return null;
+  // The /homedemo redesign renders its own two-row header.
+  if (pathname.startsWith("/admin") || pathname === "/homedemo") return null;
 
   // White text when on a dark hero page AND not scrolled
   const light = hasDarkHero && !scrolled;
@@ -245,7 +246,7 @@ export default function Navbar() {
               whiteSpace: "pre-line",
             }}
           >
-            {"Shiva Travels &\nManpower Consultancy"}
+            {"Shiva Travel &\nManpower Consultants"}
           </span>
         </Link>
 

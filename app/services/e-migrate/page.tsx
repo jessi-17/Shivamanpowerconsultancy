@@ -8,7 +8,7 @@ import PageHero from "@/components/own/PageHero";
 export const metadata: Metadata = {
   title: { absolute: "Best E-Migrate Agent in Punjab | Fast Clearance Nakodar" },
   description:
-    "Punjab's best E-Migrate registration & emigration clearance agent. Govt-mandated processing for UAE, Saudi, Qatar, Kuwait, Bahrain jobs from Nakodar & Jalandhar. Licensed agency RA B-1794 — fast, transparent.",
+    "E-Migrate registration & emigration clearance for UAE, Saudi, Qatar, Kuwait & Bahrain jobs, from Nakodar & Jalandhar. Govt-licensed agency RA B-1794.",
   keywords: [
     "e-migrate registration nakodar",
     "e-migrate processing jalandhar",

@@ -287,7 +287,7 @@ Factory and industrial worker jobs are among the most in-demand positions in the
 
 ### How to Apply
 
-1. Register your profile with a licensed recruitment agency like Shiva Manpower Consultants
+1. Register your profile with a licensed recruitment agency like Shiva Travel & Manpower Consultants
 2. Attend the interview/trade test when positions are available
 3. Complete documentation and medical
 4. Receive your visa and fly to Dubai
@@ -642,7 +642,7 @@ Indian drivers are in high demand, especially those with:
 - Knowledge of Arabic/English
 - Clean driving record
 
-Register with Shiva Manpower Consultants with a copy of your license and experience certificates.
+Register with Shiva Travel & Manpower Consultants with a copy of your license and experience certificates.
 
 ### Tips for Indian Drivers in Gulf
 
@@ -792,7 +792,7 @@ A rough comparison (monthly, after accommodation):
 
 1. **Get your passport** — Apply at the nearest PSK
 2. **Build your skills** — ITI, trade certificates, language courses
-3. **Register with a licensed agency** — Like Shiva Manpower Consultants
+3. **Register with a licensed agency** — Like Shiva Travel & Manpower Consultants
 4. **Prepare your documents** — CV, certificates, photos
 5. **Wait for the right opportunity** — Don't rush into any offer
 6. **Complete visa process** — Through E-Migrate system

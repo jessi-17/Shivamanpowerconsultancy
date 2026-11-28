@@ -8,7 +8,7 @@ import PageHero from "@/components/own/PageHero";
 export const metadata: Metadata = {
   title: { absolute: "Fastest Document Attestation in Punjab | MEA & Embassy" },
   description:
-    "Fastest document attestation, apostille & embassy services in Punjab. HRD, MEA & embassy attestation for educational, birth & marriage certificates from Nakodar/Jalandhar. Govt-licensed agency (RA B-1794).",
+    "Document attestation & apostille in Punjab: HRD, MEA & embassy attestation for education, birth & marriage certificates. Nakodar office, licence RA B-1794.",
   keywords: [
     "document attestation nakodar",
     "certificate attestation jalandhar",

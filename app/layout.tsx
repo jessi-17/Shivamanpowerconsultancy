@@ -28,10 +28,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
     default: "Shiva Travel & Manpower Consultants Nakodar | Overseas Recruitment Agency Punjab",
-    template: "%s | Shiva Manpower Consultants",
+    template: "%s | Shiva Travel & Manpower",
   },
   description:
-    "Shiva Travel & Manpower Consultants Nakodar. Government licensed overseas recruitment agency in Punjab (RA B-1794). Placing workers in UAE, Saudi Arabia, Qatar, Poland, Romania since 2002. Minimal & transparent charges, no hidden fees. Walk in office in Nakodar, Jalandhar.",
+    "Govt-licensed (RA B-1794) travel agent & overseas recruitment agency in Nakodar, Punjab. Jobs in UAE, Saudi, Qatar, Poland, Romania since 2002.",
   keywords: [
     "Shiva Travel Manpower Consultants Nakodar",
     "manpower consultancy Nakodar Punjab",
@@ -46,11 +46,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: baseUrl,
-    siteName: "Shiva Manpower Consultants",
+    siteName: "Shiva Travel & Manpower Consultants",
     title: "Shiva Travel & Manpower Consultants Nakodar | Overseas Recruitment Punjab",
     description:
-      "Government licensed manpower consultancy in Nakodar, Punjab. Placing workers in UAE, Saudi Arabia, Qatar, Poland, Romania since 2002. Minimal & transparent charges, no hidden fees.",
+      "Govt-licensed (RA B-1794) travel agent & overseas recruitment agency in Nakodar, Punjab. Jobs in UAE, Saudi, Qatar, Poland, Romania since 2002.",
     images: [
       {
         url: "/logo.jpg",
@@ -64,12 +63,12 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Shiva Travel & Manpower Consultants Nakodar | Overseas Recruitment Punjab",
     description:
-      "Government licensed manpower consultancy in Nakodar, Punjab. Placing workers in UAE, Saudi Arabia, Qatar, Poland, Romania since 2002. Minimal & transparent charges, no hidden fees.",
+      "Govt-licensed (RA B-1794) travel agent & overseas recruitment agency in Nakodar, Punjab. Jobs in UAE, Saudi, Qatar, Poland, Romania since 2002.",
     images: ["/logo.jpg"],
   },
-  alternates: {
-    canonical: baseUrl,
-  },
+  // No site-wide canonical here: every page sets its own. A canonical in the
+  // root layout is inherited by any page that forgets one and tells Google
+  // that page is a copy of the homepage.
   robots: {
     index: true,
     follow: true,
@@ -83,53 +82,18 @@ export const metadata: Metadata = {
   },
 };
 
-const localBusinessJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": `${baseUrl}/#localbusiness`,
-  name: "Shiva Travel & Manpower Consultants",
-  image: `${baseUrl}/logo.jpg`,
-  telephone: "+91-9814820432",
-  email: "info@shivatravelconsultant.in",
-  url: baseUrl,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Golden Avenue, Near Sukhjeet Hospital, Jalandhar Road",
-    addressLocality: "Nakodar",
-    addressRegion: "Punjab",
-    postalCode: "144040",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 31.12,
-    longitude: 75.47,
-  },
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      opens: "09:00",
-      closes: "18:30",
-    },
-  ],
-  priceRange: "Free for candidates",
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    bestRating: "5",
-    worstRating: "1",
-    reviewCount: "42",
-    ratingCount: "42",
-  },
-};
-
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "EmploymentAgency",
+  // One business entity for the whole site: an employment agency and a
+  // travel agency (the Google Business Profile primary category).
+  "@type": ["EmploymentAgency", "TravelAgency"],
   "@id": `${baseUrl}/#organization`,
   name: "Shiva Travel & Manpower Consultants",
-  alternateName: "Shiva Manpower Consultants Nakodar",
+  alternateName: [
+    "Shiva Travel & Manpower Consultants Nakodar",
+    "Shiva Travel Nakodar",
+    "Shiva Manpower Consultants",
+  ],
   description:
     "Government-licensed overseas recruitment agency offering Dubai visa services and specializing in Gulf & European placements for skilled Indian workers across UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Poland, Romania, and Croatia.",
   url: baseUrl,
@@ -204,8 +168,9 @@ const jsonLd = {
     "https://www.facebook.com/shivatravelnakodar/",
     "https://www.instagram.com/shiva.travels.consultants/",
     "https://www.youtube.com/@ShivaTravelNakodar",
+    "https://indosearch.in/ra/shiva-travel-manpower-consultants-reviews",
   ],
-  priceRange: "Free for candidates",
+  priceRange: "Minimal & transparent charges",
   areaServed: [
     { "@type": "City", name: "Nakodar", containedInPlace: { "@type": "State", name: "Punjab" } },
     { "@type": "City", name: "Jalandhar", containedInPlace: { "@type": "State", name: "Punjab" } },
@@ -249,11 +214,11 @@ const jsonLd = {
   },
   aggregateRating: {
     "@type": "AggregateRating",
-    ratingValue: "4.9",
+    ratingValue: "4.7",
     bestRating: "5",
     worstRating: "1",
-    reviewCount: "42",
-    ratingCount: "42",
+    reviewCount: "43",
+    ratingCount: "43",
   },
 };
 
@@ -281,10 +246,6 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://waw.gallabox.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

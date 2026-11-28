@@ -6,9 +6,9 @@ import SalaryCalcCTA from "@/components/own/SalaryCalcCTA";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Jobs in USA | H-2B Visa Recruitment for Indian Workers",
+  title: { absolute: "Jobs in USA | H-2B Visa Recruitment for Indian Workers" },
   description:
-    "Construction, manufacturing, hospitality and skilled-trade jobs in the USA under the H-2B visa. Govt-licensed Indian recruitment partner (RA B-1794). End-to-end H-2B processing, DS-160, consular interviews in Delhi & Mumbai.",
+    "H-2B jobs in the USA for Indian workers: construction, manufacturing, hospitality, skilled trades. Govt-licensed RA B-1794. End-to-end processing incl. DS-160.",
   alternates: {
     canonical: "/jobs/usa",
   },

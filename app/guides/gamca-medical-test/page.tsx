@@ -5,7 +5,7 @@ import { breadcrumbJsonLd } from "../../_lib/breadcrumb";
 export const metadata: Metadata = {
   title: { absolute: "GAMCA Medical Test — Complete Guide for Indian Workers (2026)" },
   description:
-    "Full procedure of GCC Approved Medical Centres Association (GAMCA) examination for Gulf visas. Tests included, cost, common rejection reasons, how to prepare, approved centres in Punjab.",
+    "GAMCA medical test for Gulf visas explained: tests included, cost, common rejection reasons, how to prepare and approved centres in Punjab.",
   alternates: { canonical: "/guides/gamca-medical-test" },
 };
 

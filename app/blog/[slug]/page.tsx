@@ -82,10 +82,12 @@ export async function generateMetadata({
     ? post.image
     : `https://shivatravelconsultant.in${post.image}`;
 
-  const coverAlt = post.imageAlt || `${post.title} — Shiva Manpower Consultants Nakodar`;
+  const coverAlt = post.imageAlt || `${post.title} — Shiva Travel & Manpower Consultants Nakodar`;
 
   return {
-    title: post.title,
+    // Post titles are already long; adding the " | Shiva Travel & Manpower"
+    // suffix pushes them past what Google shows, so only short titles get it.
+    title: post.title.length > 45 ? { absolute: post.title } : post.title,
     description: post.excerpt,
     keywords: post.keywords,
     alternates: { canonical: `${SITE}/blog/${slug}` },
@@ -141,7 +143,7 @@ export default async function BlogPostPage({
   });
 
   const shareUrl = `${SITE}/blog/${post.slug}`;
-  const coverAlt = post.imageAlt || `${post.title} — Shiva Manpower Consultants Nakodar`;
+  const coverAlt = post.imageAlt || `${post.title} — Shiva Travel & Manpower Consultants Nakodar`;
   const dateModified = post.dateModified || post.date;
   const howToSteps = extractHowToSteps(post.content);
   const serviceLinks = relatedServiceLinks(post);

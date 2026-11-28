@@ -233,14 +233,14 @@ export default function Testimonials() {
               <span style={{
                 fontFamily: "var(--font-display)", fontSize: 18, fontWeight: 700, color: "#fff",
               }}>
-                5.0
+                4.7
               </span>
               <Stars count={5} />
             </div>
             <span style={{
               fontFamily: "var(--font-body)", fontSize: 11, color: "rgba(255,255,255,0.5)",
             }}>
-              Based on Google Reviews
+              Based on 43 Google Reviews
             </span>
           </div>
         </a>

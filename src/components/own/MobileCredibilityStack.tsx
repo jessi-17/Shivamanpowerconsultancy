@@ -377,7 +377,7 @@ const docs = [
   {
     title: "20+ Years Operating",
     number: "Since 2002",
-    issuer: "Shiva Manpower Consultants, Nakodar",
+    issuer: "Shiva Travel & Manpower Consultants, Nakodar",
     validity: "Govt-licensed since day one",
     color: "#8b1a3a",
     icon: Star,

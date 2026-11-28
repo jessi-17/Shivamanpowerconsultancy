@@ -9,7 +9,7 @@ import EmployerQuoteForm from "./EmployerQuoteForm";
 const stats = [
   { num: "5,000+", label: "Workers Deployed" },
   { num: "12+", label: "Countries" },
-  { num: "25+", label: "Years" },
+  { num: "20+", label: "Years" },
   { num: "98%", label: "Retention" },
 ];
 
@@ -118,7 +118,7 @@ export default function EmployerHero() {
           >
             Shiva Travel &amp; Manpower Consultants provides ethically-sourced, pre-screened
             skilled workforce from India to employers across the Gulf, Europe, and beyond.
-            25+ years of reliable manpower deployment with zero compliance issues.
+            20+ years of reliable manpower deployment with zero compliance issues.
           </p>
 
           {/* Trust points */}

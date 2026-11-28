@@ -9,9 +9,9 @@ import CityTrustGrid from "@/components/own/CityTrustGrid";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Manpower Consultancy Near Hoshiarpur | Shiva Travel & Manpower Consultants",
+  title: { absolute: "Manpower Consultancy & Travel Agent near Hoshiarpur" },
   description:
-    "Looking to work abroad from Hoshiarpur? Shiva Travel & Manpower Consultants — government licensed (RA B-1794), 25+ years experience. Dubai visa agent, Saudi Arabia, Qatar, Poland, Romania jobs. Zero candidate fees. Office just 35 min from Hoshiarpur on Jalandhar Road, Nakodar.",
+    "Work abroad from Hoshiarpur with a govt-licensed agency (RA B-1794). Dubai, Saudi, Qatar, Poland & Romania jobs. Minimal, transparent fees. 35 min to Nakodar.",
   keywords: [
     "manpower consultancy Hoshiarpur",
     "overseas recruitment agency Hoshiarpur",
@@ -29,27 +29,17 @@ export const metadata: Metadata = {
   },
 };
 
+// The business itself is described once, site-wide, in app/layout.tsx
+// (@id #organization). This page describes the service offered to Hoshiarpur.
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "EmploymentAgency",
-  name: "Shiva Travel & Manpower Consultants — Hoshiarpur Region",
+  "@type": "Service",
+  name: "Overseas recruitment & work visa services for Hoshiarpur",
+  serviceType: "Overseas recruitment",
   description:
     "Government licensed overseas recruitment agency serving Hoshiarpur, Punjab. Specializing in Gulf & European placements since 2002.",
   url: "https://shivatravelconsultant.in/hoshiarpur",
-  telephone: "+91-9814820432",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Golden Avenue, Near Sukhjeet Hospital, Jalandhar Road",
-    addressLocality: "Nakodar",
-    addressRegion: "Punjab",
-    postalCode: "144040",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 31.12,
-    longitude: 75.47,
-  },
+  provider: { "@id": "https://shivatravelconsultant.in/#organization" },
   areaServed: {
     "@type": "City",
     name: "Hoshiarpur",
@@ -67,10 +57,10 @@ const destinations = [
 ];
 
 const stats = [
-  { value: "25+", label: "Years Experience" },
+  { value: "20+", label: "Years Experience" },
   { value: "5,000+", label: "Workers Placed" },
   { value: "20+", label: "Countries" },
-  { value: "Zero", label: "Fees Charged" },
+  { value: "No", label: "Hidden Fees" },
 ];
 
 const trustReasons = [
@@ -83,10 +73,10 @@ const trustReasons = [
 ];
 
 const faqs = [
-  { q: "How do I reach Nakodar from Hoshiarpur?", a: "From Hoshiarpur Bus Stand, take any Hoshiarpurâ†’Nakodar or Hoshiarpurâ†’Kapurthala bus (every 30 min, ₹80, 1 hour via Tanda“Phagwara route). By private vehicle: NH-44 or NH-503, 50 km, ~1 hour. Many families travel Saturday morning, finish consultation by lunch, return same day." },
+  { q: "How do I reach Nakodar from Hoshiarpur?", a: "From Hoshiarpur Bus Stand, take any Hoshiarpur→Nakodar or Hoshiarpur→Kapurthala bus (every 30 min, ₹80, 1 hour via Tanda–Phagwara route). By private vehicle: NH-44 or NH-503, 50 km, ~1 hour. Many families travel Saturday morning, finish consultation by lunch, return same day." },
   { q: "Do you accept candidates from Dasuya, Mukerian, Mahilpur villages?", a: "Yes — Hoshiarpur district is one of our top placement regions. Workers from Dasuya, Mukerian, Garhdiwala, Tanda, Mahilpur, Bhunga regularly visit. The 1-hour journey is worth it — we are the closest government-licensed RA agency for the entire Hoshiarpur belt." },
-  { q: "I work in Hoshiarpur woodcraft / carpentry — does this skill help abroad?", a: "Hugely. Romania, Croatia, Poland have shortage of skilled carpenters and wood-fitting workers in construction. Saudi NEOM project hires interior carpentry and fit-out specialists. Your existing craft skill could mean ₹3“5L higher annual salary vs unskilled labourers. Bring photos of your work — we share with employers." },
-  { q: "What overseas jobs suit Mukerian power plant workers?", a: "Mukerian power plant fitters, electricians, mechanics match Saudi Aramco contractor demands, Qatar plant maintenance roles, and Romania industrial manufacturing. Typical salaries ₹65k“1L INR monthly + free accommodation. Bring your work experience and any vocational certificates." },
+  { q: "I work in Hoshiarpur woodcraft / carpentry — does this skill help abroad?", a: "Hugely. Romania, Croatia, Poland have shortage of skilled carpenters and wood-fitting workers in construction. Saudi NEOM project hires interior carpentry and fit-out specialists. Your existing craft skill could mean ₹3–5L higher annual salary vs unskilled labourers. Bring photos of your work — we share with employers." },
+  { q: "What overseas jobs suit Mukerian power plant workers?", a: "Mukerian power plant fitters, electricians, mechanics match Saudi Aramco contractor demands, Qatar plant maintenance roles, and Romania industrial manufacturing. Typical salaries ₹65k–1L INR monthly + free accommodation. Bring your work experience and any vocational certificates." },
   { q: "What are the fees for Hoshiarpur candidates?", a: "Service charges are minimal, transparent, and shown on a board in our Nakodar office. Every cost — application, GAMCA medical, visa, ticket — explained upfront before deposit. Follows Indian government regulations. We do NOT charge extra for travel from Hoshiarpur or any other district." },
   { q: "Is Shiva Travel licensed for placements outside Gulf?", a: "Yes — our MEA RA License B-1794 is valid for placements globally, including Europe (Romania, Poland, Croatia, Schengen countries) and all Gulf countries. Many Hoshiarpur woodworkers go to Romania/Croatia, while drivers and welders prefer Gulf. We help you choose based on your skills." },
 ];
@@ -135,7 +125,7 @@ export default function HoshiarpurPage() {
           ]}
           image={{ src: "/shiva-manpower-nakodar-office-punjab.webp", alt: "Shiva Travel Manpower Consultants office near Hoshiarpur" }}
           imageSeal={{ title: "Walk-in from Hoshiarpur", subtitle: "35 mins to Nakodar office" }}
-          microChip={{ value: "4.9â˜…", label: "200+ Reviews" }}
+          microChip={{ value: "4.7★", label: "43 Reviews" }}
         />
 
         {/* ===== STATS BAR — floating overlap card ===== */}
@@ -153,7 +143,7 @@ export default function HoshiarpurPage() {
             <div style={{ textAlign: "center", marginBottom: 56 }}>
               <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.75rem, 3vw, 2.25rem)", fontWeight: 700, color: "#0b1c30", marginBottom: 12 }}>Why Families from Hoshiarpur Trust Shiva Travel</h2>
               <p style={{ fontFamily: "var(--font-body)", fontSize: 16, color: "#43474d", lineHeight: 1.7, maxWidth: 640, margin: "0 auto" }}>
-                Government licensed, zero fees, and decades of proven results for the Hoshiarpur and Doaba region.
+                Government licensed, minimal & transparent charges, and two decades of proven results for the Hoshiarpur and Doaba region. We also handle tourist and visit visas, passports and document attestation from the same office.
               </p>
             </div>
 
@@ -250,7 +240,7 @@ export default function HoshiarpurPage() {
               </a>
             </div>
             <p style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "rgba(255,255,255,0.35)", marginTop: 24 }}>
-              Government Licensed | RA B-1794 | Zero Candidate Fees
+              Government Licensed | RA B-1794 | Transparent Charges
             </p>
           </div>
         </section>

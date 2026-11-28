@@ -7,9 +7,10 @@ import PageHero from "@/components/own/PageHero";
 import FlagIcon from "@/components/own/FlagIcon";
 
 export const metadata: Metadata = {
-  title: "Jobs in Europe | Poland, Romania, Croatia Work Opportunities",
+  title: { absolute: "Jobs in Europe | Poland, Romania, Croatia Work Opportunities" },
   description:
-    "Find factory, warehouse, and skilled worker jobs in Europe through Shiva Travel & Manpower Consultants. Government licensed recruitment for Poland, Romania, Croatia, Malta. Work permit assistance. No hidden fees.",
+    "Factory, warehouse and skilled jobs in Poland, Romania, Croatia & Malta for Indian workers. Govt-licensed recruitment with work permit support. No hidden fees.",
+  alternates: { canonical: "/jobs/europe" },
 };
 
 const countries = [
@@ -299,7 +300,7 @@ export default function JobsInEurope() {
               Start Your European<br />Dream Today
             </h2>
             <p style={{ fontFamily: "var(--font-body)", fontSize: 16, color: "rgba(255,255,255,0.6)", lineHeight: 1.7, marginBottom: 36, maxWidth: 480, margin: "0 auto 36px" }}>
-              Walk in to our office at Golden Avenue, Nakodar or call us today. No fees. No hidden charges. Government licensed recruitment.
+              Walk in to our office at Golden Avenue, Nakodar or call us today. Minimal, transparent charges. No hidden fees. Government licensed recruitment.
             </p>
             <div style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
               <Link href="/contactus" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "#ffffff", color: "#1e3a5f", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>

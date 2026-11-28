@@ -9,9 +9,9 @@ const CTASection = dynamic(() => import("@/components/own/CTASection"));
 import SalaryCalcCTA from "@/components/own/SalaryCalcCTA";
 
 export const metadata: Metadata = {
-  title: "Jobs Abroad for Indians – UAE, Saudi, Qatar, Europe | Shiva Manpower Consultants",
+  title: { absolute: "Jobs Abroad for Indians – UAE, Saudi, Qatar, Europe" },
   description:
-    "Find overseas jobs in Dubai, Saudi Arabia, Qatar, Poland & Romania. Minimal charges, no hidden fees. Government-licensed recruitment agency in India. Subscribe for daily/weekly job alerts. 5,000+ workers placed.",
+    "Overseas jobs in Dubai, Saudi Arabia, Qatar, Poland & Romania from a govt-licensed Indian recruitment agency. Minimal charges, no hidden fees. Free job alerts.",
   keywords: [
     "overseas jobs for Indians",
     "Gulf jobs from Punjab",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     canonical: "/job-seekers",
   },
   openGraph: {
-    title: "Jobs Abroad for Indians – UAE, Saudi, Qatar, Europe | Shiva Manpower",
+    title: "Jobs Abroad for Indians – UAE, Saudi, Qatar, Europe | Shiva Travel & Manpower",
     description: "Find your dream overseas job. Minimal charges, no hidden fees. Government-licensed, 5,000+ workers placed. Subscribe for job alerts.",
     url: "https://shivatravelconsultant.in/job-seekers",
     type: "website",

@@ -5,7 +5,7 @@ import { breadcrumbJsonLd } from "../../_lib/breadcrumb";
 export const metadata: Metadata = {
   title: { absolute: "Romania vs Poland vs UAE vs Saudi — Work Visa Comparison 2026" },
   description:
-    "Complete side-by-side comparison of overseas work visas for Indian workers. Salaries, timelines, requirements, accommodation, EU vs Gulf — decide which country fits your profile best.",
+    "Side-by-side comparison of work visas for Indian workers: salaries, timelines, requirements and accommodation, EU vs Gulf. Find the country that fits you.",
   alternates: { canonical: "/guides/work-visa-comparison" },
 };
 

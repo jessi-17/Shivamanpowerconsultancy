@@ -46,7 +46,7 @@ export const employerCountries: EmployerCountryData[] = [
     flag: "\u{1F1E6}\u{1F1EA}",
     metaTitle: "Hire Skilled Indian Workers for UAE | Licensed Manpower Agency India",
     metaDescription:
-      "Recruit pre-screened Indian workers for UAE construction, hospitality, oil & gas, and manufacturing. Government-licensed agency (MEA RA B-1794). 2,000+ workers deployed to Dubai, Abu Dhabi & Sharjah.",
+      "Pre-screened Indian workers for UAE construction, hospitality, oil & gas and factories. MEA-licensed (RA B-1794). 2,000+ deployed to Dubai, Abu Dhabi & Sharjah.",
     keywords: [
       "hire Indian workers UAE",
       "manpower supply Dubai",
@@ -57,7 +57,7 @@ export const employerCountries: EmployerCountryData[] = [
     ],
     heroHeadline: "Hire Skilled Indian Workers for the UAE",
     heroSubtext:
-      "Source pre-screened, skilled workforce from India for your UAE operations. From Dubai's construction boom to Abu Dhabi's hospitality sector — we supply reliable, compliant manpower with 25+ years of deployment experience.",
+      "Source pre-screened, skilled workforce from India for your UAE operations. From Dubai's construction boom to Abu Dhabi's hospitality sector — we supply reliable, compliant manpower with 20+ years of deployment experience.",
     stats: [
       { value: "2,000+", label: "Workers in UAE" },
       { value: "6+", label: "Industries" },
@@ -155,7 +155,7 @@ export const employerCountries: EmployerCountryData[] = [
     flag: "\u{1F1F8}\u{1F1E6}",
     metaTitle: "Hire Indian Workers for Saudi Arabia | Government-Licensed Recruitment Agency",
     metaDescription:
-      "Recruit skilled Indian manpower for Saudi Arabia's Vision 2030 projects. Construction, oil & gas, hospitality & manufacturing. MEA licensed agency with 1,500+ workers deployed to KSA.",
+      "Skilled Indian manpower for Saudi Vision 2030 projects: construction, oil & gas, hospitality, manufacturing. MEA-licensed, 1,500+ workers deployed to KSA.",
     keywords: [
       "hire Indian workers Saudi Arabia",
       "manpower agency India to KSA",
@@ -258,7 +258,7 @@ export const employerCountries: EmployerCountryData[] = [
     flag: "\u{1F1F6}\u{1F1E6}",
     metaTitle: "Hire Indian Workers for Qatar | Licensed Manpower Consultancy India",
     metaDescription:
-      "Source skilled Indian workers for Qatar's construction, oil & gas, and hospitality sectors. Government-licensed (MEA). 800+ workers deployed to Doha and across Qatar.",
+      "Skilled Indian workers for Qatar's construction, oil & gas and hospitality sectors. Government-licensed (MEA). 800+ workers deployed to Doha and across Qatar.",
     keywords: [
       "hire Indian workers Qatar",
       "manpower supply Doha",
@@ -350,7 +350,7 @@ export const employerCountries: EmployerCountryData[] = [
     flag: "\u{1F1F0}\u{1F1FC}",
     metaTitle: "Hire Indian Workers for Kuwait | Trusted Recruitment Agency India",
     metaDescription:
-      "Recruit skilled Indian manpower for Kuwait's construction, oil & gas, and service sectors. MEA-licensed agency. 500+ workers deployed with full Kuwait labour law compliance.",
+      "Skilled Indian manpower for Kuwait's construction, oil & gas and service sectors. MEA-licensed agency, 500+ workers deployed in line with Kuwait labour law.",
     keywords: [
       "hire Indian workers Kuwait",
       "manpower supply Kuwait",
@@ -442,7 +442,7 @@ export const employerCountries: EmployerCountryData[] = [
     flag: "\u{1F1E7}\u{1F1ED}",
     metaTitle: "Hire Indian Workers for Bahrain | Licensed Manpower Agency India",
     metaDescription:
-      "Source skilled Indian workers for Bahrain's construction, hospitality, and manufacturing sectors. Government-licensed recruitment agency with proven deployment track record.",
+      "Skilled Indian workers for Bahrain's construction, hospitality and manufacturing sectors, from a government-licensed agency with a proven track record.",
     keywords: [
       "hire Indian workers Bahrain",
       "manpower supply Bahrain",
@@ -534,7 +534,7 @@ export const employerCountries: EmployerCountryData[] = [
     flag: "\u{1F1F4}\u{1F1F2}",
     metaTitle: "Hire Indian Workers for Oman | Trusted Recruitment Agency India",
     metaDescription:
-      "Recruit skilled Indian manpower for Oman's construction, oil & gas, and hospitality sectors. Government-licensed (MEA) with reliable deployment across Muscat and Oman.",
+      "Skilled Indian manpower for Oman's construction, oil & gas and hospitality sectors. Government-licensed (MEA), with reliable deployment across Muscat and Oman.",
     keywords: [
       "hire Indian workers Oman",
       "manpower supply Oman",
@@ -627,7 +627,7 @@ export const employerCountries: EmployerCountryData[] = [
     flag: "\u{1F1F5}\u{1F1F1}",
     metaTitle: "Hire Indian Workers for Poland | Licensed Recruitment Agency India",
     metaDescription:
-      "Source skilled Indian workers for Poland's manufacturing, agriculture, and construction sectors. Government-licensed Indian agency with European labour compliance expertise.",
+      "Skilled Indian workers for Poland's manufacturing, agriculture and construction sectors, from a government-licensed agency that knows EU labour compliance.",
     keywords: [
       "hire Indian workers Poland",
       "Indian manpower Poland",
@@ -719,7 +719,7 @@ export const employerCountries: EmployerCountryData[] = [
     flag: "\u{1F1F7}\u{1F1F4}",
     metaTitle: "Hire Indian Workers for Romania | Trusted Manpower Agency India",
     metaDescription:
-      "Recruit skilled Indian workers for Romania's manufacturing, construction, and agriculture sectors. Government-licensed Indian recruitment agency with EU compliance expertise.",
+      "Skilled Indian workers for Romania's manufacturing, construction and agriculture sectors, from a government-licensed agency with EU compliance expertise.",
     keywords: [
       "hire Indian workers Romania",
       "Indian manpower Romania",
@@ -897,7 +897,7 @@ export const employerCountries: EmployerCountryData[] = [
     flag: "\u{1F1F2}\u{1F1F9}",
     metaTitle: "Hire Indian Workers for Malta | Government-Licensed Agency India",
     metaDescription:
-      "Recruit skilled Indian workers for Malta's hospitality, construction, and services sectors. Licensed Indian manpower agency with EU work permit processing expertise.",
+      "Skilled Indian workers for Malta's hospitality, construction and services sectors, from a licensed Indian agency experienced in EU work permits.",
     keywords: [
       "hire Indian workers Malta",
       "Indian manpower Malta",
@@ -1069,7 +1069,7 @@ export const employerCountries: EmployerCountryData[] = [
     flag: "\u{1F1E8}\u{1F1FF}",
     metaTitle: "Hire Indian Workers for Czech Republic | Trusted Recruitment Agency India",
     metaDescription:
-      "Recruit skilled Indian manpower for Czech Republic's manufacturing, automotive, and industrial sectors. Licensed agency with EU work permit processing expertise.",
+      "Skilled Indian manpower for the Czech Republic's manufacturing, automotive and industrial sectors, from a licensed agency experienced in EU work permits.",
     keywords: [
       "hire Indian workers Czech Republic",
       "Indian manpower Czech Republic",

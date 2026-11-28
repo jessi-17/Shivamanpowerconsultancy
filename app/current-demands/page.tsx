@@ -15,7 +15,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: { absolute: "Live Overseas Job Openings | UAE, Saudi, Poland Vacancies" },
   description:
-    "Live overseas job openings in construction, factory, driving, hospitality & healthcare. From Punjab's best govt-licensed recruitment agency — UAE, Saudi, Qatar, Poland, Romania. Apply directly, transparent fees.",
+    "Live overseas job openings in construction, factory, driving, hospitality & healthcare in UAE, Saudi, Qatar, Poland & Romania. Apply via a govt-licensed agency.",
   alternates: { canonical: "/current-demands" },
 };
 

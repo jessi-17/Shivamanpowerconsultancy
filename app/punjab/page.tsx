@@ -7,7 +7,7 @@ import Testimonials from "@/components/own/Testimonials";
 export const metadata: Metadata = {
   title: { absolute: "Best Travel Agent, Immigration & Manpower Consultancy in Punjab" },
   description:
-    "Punjab's best govt-licensed travel agent, immigration office & overseas recruitment agency. RA B-1794, 20+ years, 5,000+ placed. UAE, Saudi, Qatar, Poland, Romania visas from Nakodar, Jalandhar, Kapurthala, Phagwara, Hoshiarpur, Nawanshahr.",
+    "Punjab's govt-licensed travel agent, immigration office & recruitment agency. RA B-1794, 5,000+ placed. Serving Nakodar, Jalandhar, Kapurthala, Phagwara & more.",
   keywords: [
     "best travel agent in punjab",
     "best immigration office in punjab",
@@ -31,13 +31,16 @@ export const metadata: Metadata = {
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "TravelAgency", "EmploymentAgency"],
+  // Same @id as the site-wide business in app/layout.tsx, so search engines
+  // treat this as extra detail about one business, not a second one.
+  "@id": "https://shivatravelconsultant.in/#organization",
   name: "Shiva Travel & Manpower Consultants",
   description:
     "Punjab's best government-licensed travel agent, immigration office and overseas recruitment agency. Serving Nakodar, Jalandhar, Kapurthala, Phagwara, Hoshiarpur and Nawanshahr since 2002.",
-  url: "https://shivatravelconsultant.in/punjab",
+  url: "https://shivatravelconsultant.in",
   telephone: "+91-9814820432",
   image: "https://shivatravelconsultant.in/shiva-manpower-nakodar-office-punjab.webp",
-  priceRange: "Affordable (Minimal & Transparent Charges)",
+  priceRange: "Minimal & transparent charges",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Golden Avenue, Near Sukhjeet Hospital, Jalandhar Road",
@@ -64,11 +67,10 @@ const localBusinessJsonLd = {
   },
   aggregateRating: {
     "@type": "AggregateRating",
-    ratingValue: "4.9",
+    ratingValue: "4.7",
     bestRating: "5",
-    reviewCount: "42",
+    reviewCount: "43",
   },
-  sameAs: ["https://shivatravelconsultant.in"],
 };
 
 const cities = [
@@ -108,11 +110,11 @@ const stats = [
 ];
 
 const trustReasons = [
-  { title: "Statewide Coverage — 6 Doaba Cities, One Office", desc: "We are the only fully-licensed Recruiting Agent operating from inside Punjab's Doaba belt with structured outreach to Nakodar, Jalandhar, Kapurthala, Phagwara, Hoshiarpur and Nawanshahr. Workers from Amritsar, Ludhiana, Tarn Taran, Moga also visit us regularly — the geographic reach matters because it means we understand worker profiles from every Punjab sub-region." },
+  { title: "Statewide Coverage — 6 Doaba Cities, One Office", desc: "We are a fully licensed Recruiting Agent (RA B-1794) based inside Punjab's Doaba belt, with structured outreach to Nakodar, Jalandhar, Kapurthala, Phagwara, Hoshiarpur and Nawanshahr. Workers from Amritsar, Ludhiana, Tarn Taran, Moga also visit us regularly — the geographic reach matters because it means we understand worker profiles from every Punjab sub-region." },
   { title: "Punjab Worker Skill-Matching Network", desc: "Punjab workers have distinct regional skill clusters — Hoshiarpur woodcraft, Jalandhar sports goods, Kapurthala engineering diplomas, Banga sugar mill, Phagwara hospitality. We map each cluster to its highest-paying overseas destination: Hoshiarpur woodworkers to Romania, Banga sugar workers to Poland food processing, etc. State-level expertise that smaller city agents cannot offer." },
   { title: "MEA RA B-1794 — Punjab's Most-Verifiable Agency", desc: "We are licensed by the Ministry of External Affairs (RA B-1794/PUN/PER/100/5/10094/2022, valid through June 2027), E-Migrate registered, ALMRA Punjab member. Verify on emigrate.gov.in — search 'Punjab' and you'll find our agency listed among very few that hold an actual government license in the state." },
   { title: "5,000+ Punjab Placements in 20+ Countries", desc: "Across UAE (1,800+), Saudi Arabia (1,200+), Qatar (600+), Poland (450+), Romania (400+), Kuwait, Bahrain, Croatia, Schengen Europe — Punjabi workers placed via Shiva Travel constitute one of the largest Doaba-origin overseas workforce networks. Real volume, real long-term tracking." },
-  { title: "Direct Employer Network — Not a Reseller", desc: "Most Punjab recruitment offices are sub-agents who route your case through bigger agencies in Delhi/Mumbai — adding silent commission to your fee. We have direct MoUs with 500+ overseas employers, negotiated directly. No middle layer means lower charges and faster decisions on your case." },
+  { title: "Direct Employer Network — Not a Reseller", desc: "Some recruitment offices are sub-agents who route your case through bigger agencies in Delhi/Mumbai — adding silent commission to your fee. We have direct MoUs with 500+ overseas employers, negotiated directly. No middle layer means lower charges and faster decisions on your case." },
   { title: "Walk-In Office Serving All of Punjab", desc: "Golden Avenue, Jalandhar Road, Nakodar — central in the Doaba belt and reachable from Jalandhar (30 min), Kapurthala (30 min), Phagwara (40 min), Hoshiarpur (1 hr), Nawanshahr (1 hr). Open Mon–Sat 9 AM–6:30 PM. No appointment required for Punjab candidates." },
 ];
 

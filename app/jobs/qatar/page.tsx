@@ -6,9 +6,10 @@ import SalaryCalcCTA from "@/components/own/SalaryCalcCTA";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Jobs in Qatar | Doha Work Opportunities for Indian Workers",
+  title: { absolute: "Jobs in Qatar | Doha Work Opportunities for Indian Workers" },
   description:
-    "Find high-paying jobs in Qatar through Shiva Travel & Manpower Consultants. Government licensed recruitment for Doha and across Qatar. Construction, hospitality, oil & gas jobs. No hidden fees.",
+    "Jobs in Doha and across Qatar for Indian workers: construction, hospitality, oil & gas. Govt-licensed recruitment from Punjab. No hidden fees.",
+  alternates: { canonical: "/jobs/qatar" },
 };
 
 const jobCategories = [
@@ -271,7 +272,7 @@ export default function JobsInQatar() {
               Ready to Start Your<br />Career in Qatar?
             </h2>
             <p style={{ fontFamily: "var(--font-body)", fontSize: 16, color: "rgba(255,255,255,0.6)", lineHeight: 1.7, marginBottom: 36, maxWidth: 480, margin: "0 auto 36px" }}>
-              Walk in to our office at Golden Avenue, Nakodar or call us today. No fees. No hidden charges. Government licensed recruitment.
+              Walk in to our office at Golden Avenue, Nakodar or call us today. Minimal, transparent charges. No hidden fees. Government licensed recruitment.
             </p>
             <div style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
               <Link href="/contactus" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "#ffffff", color: "#5b1a3a", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>

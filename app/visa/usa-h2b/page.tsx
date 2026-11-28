@@ -5,9 +5,9 @@ import { breadcrumbJsonLd } from "../../_lib/breadcrumb";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "USA H-2B Visa from India | Govt-Licensed H-2B Recruitment Partner",
+  title: { absolute: "USA H-2B Visa from India | Govt-Licensed H-2B Recruitment Partner" },
   description:
-    "End-to-end H-2B visa processing for Indian workers going to the USA. MEA Licensed RA B-1794. Sourcing, trade testing, DS-160, US consular interview coordination in Delhi & Mumbai.",
+    "End-to-end H-2B visa processing for Indian workers going to the USA. MEA-licensed RA B-1794: sourcing, trade testing, DS-160 and US consular interviews.",
   keywords:
     "h-2b visa india, h-2b recruitment agency, usa work visa from punjab, ds-160 nakodar, us consulate interview punjab, h-2b agency nakodar, h-2b visa processing india",
   alternates: {
@@ -118,7 +118,7 @@ export default function USAH2BVisaPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([
           { name: "Home", href: "/" },
-          { name: "Visa Services", href: "/visa" },
+          { name: "Visa Services", href: "/services" },
           { name: "USA H-2B Visa", href: "/visa/usa-h2b" },
         ])) }}
       />

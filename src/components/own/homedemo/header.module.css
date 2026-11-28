@@ -1,0 +1,332 @@
+/* ─── Row 1: logo + trust badges (desktop only) ─────────── */
+.top {
+  background: #fff;
+}
+.topInner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+}
+.logo {
+  display: block;
+}
+.brandName {
+  display: block;
+  font-family: var(--demo-display);
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: #0b1f44;
+}
+.brandTag {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--demo-body);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #4a5670;
+}
+.badges {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.badge,
+.badgeLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.badgeLink {
+  text-decoration: none;
+  color: inherit;
+}
+.badgeLink:hover .badgeTop {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.badgeIcon {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  background: rgba(12, 42, 91, 0.07);
+  color: #0c2a5b;
+  flex-shrink: 0;
+}
+.badgeTop {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--demo-display);
+  font-size: 15px;
+  font-weight: 800;
+  color: #0b1f44;
+}
+.badgeSub {
+  display: block;
+  margin-top: 1px;
+  font-family: var(--demo-body);
+  font-size: 13px;
+  font-weight: 500;
+  color: #4a5670;
+}
+.star {
+  color: #f4a71d;
+  fill: #f4a71d;
+}
+
+/* ─── Row 2: menu bar ─────────────────────────────────────
+   A full-width navy bar. Once scrolled past (DemoHeader.tsx
+   adds .pinned) it sticks to the top edge, full width, with a
+   frosted finish and the logo added on the left.             */
+.sentinel {
+  height: 1px;
+  margin-bottom: -1px;
+}
+.bar {
+  position: relative;
+  z-index: 60;
+  background: #0c2a5b;
+}
+.barSpacer {
+  height: 64px;
+}
+.barInner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.pinned {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(12, 42, 91, 0.94);
+  backdrop-filter: blur(14px) saturate(1.4);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  box-shadow: 0 8px 24px rgba(8, 29, 66, 0.22);
+}
+
+.miniBrand {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-family: var(--demo-display);
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.15;
+}
+.miniBrand img {
+  display: block;
+  border-radius: 9px;
+  background: #fff;
+}
+/* desktop: the logo appears inside the floating bar */
+.pinned .miniBrand {
+  display: flex;
+  color: #fff;
+}
+
+.menu {
+  display: flex;
+  gap: 2px;
+  list-style: none;
+  margin: 0 0 0 -14px;
+  padding: 0;
+}
+.pinned .menu {
+  margin-left: 0;
+}
+.menu a {
+  display: block;
+  padding: 9px 14px;
+  border-radius: 10px;
+  font-family: var(--demo-display);
+  font-size: 15px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 150ms, color 150ms;
+}
+.menu a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+}
+.menu a[aria-current="page"] {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.14);
+}
+.barActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #25d366;
+  color: #fff;
+  font-family: var(--demo-display);
+  font-size: 15px;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  white-space: nowrap;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.12);
+  transition: background-color 150ms;
+}
+.wa:hover {
+  background: #1ebe5a;
+}
+.burger {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 12px;
+  background: rgba(12, 42, 91, 0.07);
+  color: #0b1f44;
+  cursor: pointer;
+  place-items: center;
+}
+
+/* Phone menu: a rounded card under the bar */
+.panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 8px;
+  right: 8px;
+  padding: 8px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 20px 44px rgba(8, 29, 66, 0.18);
+}
+.panel[hidden] {
+  display: none;
+}
+.panel ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+.panel a {
+  display: block;
+  padding: 14px 16px;
+  border-radius: 10px;
+  font-family: var(--demo-display);
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #0b1f44;
+  text-decoration: none;
+}
+.panel a:hover,
+.panel a[aria-current="page"] {
+  background: rgba(12, 42, 91, 0.06);
+}
+
+/* Focus rings: light red on navy, brand red on white (both ≥ 3:1) */
+.menu a:focus-visible,
+.wa:focus-visible,
+.pinned .miniBrand:focus-visible {
+  outline: 3px solid #ff8a8a;
+  outline-offset: 2px;
+}
+.burger:focus-visible,
+.panel a:focus-visible,
+.brand:focus-visible,
+.miniBrand:focus-visible,
+.badgeLink:focus-visible {
+  outline: 3px solid #d62828;
+  outline-offset: 2px;
+}
+@media (min-width: 1024px) {
+  .panel {
+    display: none;
+  }
+}
+@media (max-width: 1280px) {
+  /* make room for the logo inside the floating bar */
+  .pinned .miniBrand span {
+    display: none;
+  }
+}
+@media (max-width: 1180px) {
+  .menu a {
+    padding: 9px 10px;
+    font-size: 14.5px;
+  }
+  .badges {
+    gap: 24px;
+  }
+  .brandTag {
+    display: none;
+  }
+}
+
+/* ─── Phones & tablets: one white bar ───────────────────── */
+@media (max-width: 1023px) {
+  .top {
+    display: none;
+  }
+  .bar {
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(8, 29, 66, 0.06);
+  }
+  .barInner {
+    height: 64px;
+    padding: 0 16px;
+  }
+  .barSpacer {
+    height: 64px;
+  }
+  .pinned {
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 6px 20px rgba(8, 29, 66, 0.12);
+  }
+  .miniBrand,
+  .pinned .miniBrand {
+    display: flex;
+    color: #0b1f44;
+  }
+  .pinned .miniBrand span {
+    display: inline;
+  }
+  .menu,
+  .wa {
+    display: none;
+  }
+  .burger {
+    display: grid;
+  }
+  .panel {
+    left: 8px;
+    right: 8px;
+  }
+}

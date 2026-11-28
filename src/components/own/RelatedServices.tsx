@@ -9,6 +9,7 @@ const relatedLinks: Record<ServiceSlug, { name: string; href: string; desc: stri
     { name: "Qatar Visa", href: "/visa/qatar", desc: "GAMCA-approved testing for Qatar employment." },
     { name: "Kuwait & Bahrain Visa", href: "/visa/kuwait", desc: "GCC medical certification for all Gulf visas." },
     { name: "E-Migrate Registration", href: "/services/e-migrate", desc: "Pair medical with E-Migrate clearance." },
+    { name: "GAMCA Test Guide", href: "/guides/gamca-medical-test", desc: "Tests included, cost, rejection reasons and how to prepare." },
   ],
   "e-migrate": [
     { name: "UAE Work Visa", href: "/visa/uae", desc: "E-Migrate required for ECR passport-holders going to UAE." },
@@ -16,6 +17,7 @@ const relatedLinks: Record<ServiceSlug, { name: string; href: string; desc: stri
     { name: "Qatar & Kuwait Visa", href: "/visa/qatar", desc: "Gulf work visas need POE clearance via E-Migrate." },
     { name: "GAMCA Medical", href: "/services/gamca-medical", desc: "Required Gulf medical examination — pair with E-Migrate." },
     { name: "Document Attestation", href: "/services/document-attestation", desc: "MEA-attested docs needed before E-Migrate filing." },
+    { name: "Verify an RA Licence", href: "/guides/how-to-verify-licensed-ra-agency", desc: "Check any agent's MEA licence on eMigrate before you pay." },
   ],
   "document-attestation": [
     { name: "Romania Visa", href: "/visa/romania", desc: "Attested degree/marriage certificates required." },

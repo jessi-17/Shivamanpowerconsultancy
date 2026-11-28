@@ -9,9 +9,9 @@ import CityTrustGrid from "@/components/own/CityTrustGrid";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Manpower Consultancy Near Nawanshahr | Shiva Travel & Manpower Consultants",
+  title: { absolute: "Manpower Consultancy & Travel Agent near Nawanshahr" },
   description:
-    "Looking for overseas jobs from Nawanshahr? Shiva Travel & Manpower Consultants — government licensed (RA B-1794), 25+ years experience. Jobs in Dubai, Saudi Arabia, Qatar, Poland, Romania. Zero candidate fees. Office near Nawanshahr on Jalandhar Road, Nakodar.",
+    "Overseas jobs from Nawanshahr through a govt-licensed agency (RA B-1794). Dubai, Saudi, Qatar, Poland & Romania. Minimal, transparent fees. Office in Nakodar.",
   keywords: [
     "manpower consultancy Nawanshahr",
     "overseas recruitment agency Nawanshahr",
@@ -29,27 +29,17 @@ export const metadata: Metadata = {
   },
 };
 
+// The business itself is described once, site-wide, in app/layout.tsx
+// (@id #organization). This page describes the service offered to Nawanshahr.
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "EmploymentAgency",
-  name: "Shiva Travel & Manpower Consultants — Nawanshahr Region",
+  "@type": "Service",
+  name: "Overseas recruitment & work visa services for Nawanshahr",
+  serviceType: "Overseas recruitment",
   description:
     "Government licensed overseas recruitment agency serving Nawanshahr (Shaheed Bhagat Singh Nagar), Punjab. Specializing in Gulf & European placements since 2002.",
   url: "https://shivatravelconsultant.in/nawanshahr",
-  telephone: "+91-9814820432",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Golden Avenue, Near Sukhjeet Hospital, Jalandhar Road",
-    addressLocality: "Nakodar",
-    addressRegion: "Punjab",
-    postalCode: "144040",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 31.12,
-    longitude: 75.47,
-  },
+  provider: { "@id": "https://shivatravelconsultant.in/#organization" },
   areaServed: {
     "@type": "City",
     name: "Nawanshahr",
@@ -67,17 +57,17 @@ const destinations = [
 ];
 
 const stats = [
-  { value: "25+", label: "Years Experience" },
+  { value: "20+", label: "Years Experience" },
   { value: "5,000+", label: "Workers Placed" },
   { value: "20+", label: "Countries" },
-  { value: "Zero", label: "Fees Charged" },
+  { value: "No", label: "Hidden Fees" },
 ];
 
 const trustReasons = [
   { title: "1-Hour from Nawanshahr via Banga Route", desc: "Our office is 45 km from Nawanshahr (SBS Nagar) city on Jalandhar Road, Nakodar. Direct buses every 30 min via Banga route (₹70, 1 hour). Also accessible via Phagwara — slightly longer at 1 hour 15 min." },
-  { title: "Agricultural Worker Specialty — Banga Belt", desc: "Many Nawanshahr (SBS Nagar) families have agricultural backgrounds — Banga sugar belt, Balachaur farming. Poland and Romania actively recruit Indian workers for agriculture, food processing, dairy farming. Salaries 5“8x typical India farm wages." },
+  { title: "Agricultural Worker Specialty — Banga Belt", desc: "Many Nawanshahr (SBS Nagar) families have agricultural backgrounds — Banga sugar belt, Balachaur farming. Poland and Romania actively recruit Indian workers for agriculture, food processing, dairy farming. Salaries 5–8x typical India farm wages." },
   { title: "Sugar Mill & Industrial Worker Tie-Ups", desc: "Banga sugar mill workers and Garhshankar industrial area workers have direct experience that matches Poland food processing and Romania manufacturing employer demands. Pre-existing skills translate to higher overseas pay grades." },
-  { title: "Skilled Trade Placements — Welders, Fitters, Electricians", desc: "Welders, electricians and fitters from Nawanshahr district routinely placed in Saudi NEOM, UAE Etihad Rail, Qatar Lusail. Highest demand, highest salaries — ₹85k“1.3L monthly + free accommodation." },
+  { title: "Skilled Trade Placements — Welders, Fitters, Electricians", desc: "Welders, electricians and fitters from Nawanshahr district routinely placed in Saudi NEOM, UAE Etihad Rail, Qatar Lusail. Highest demand, highest salaries — ₹85k–1.3L monthly + free accommodation." },
   { title: "Govt-Licensed RA B-1794", desc: "MEA-issued, valid through June 2027. E-Migrate registered, ALMRA Punjab member. Verifiable on official emigrate.gov.in portal. Unlike unlicensed agents in Banga/Balachaur, we handle every step under government regulation." },
   { title: "Documentation Help in Plain Punjabi", desc: "Our team explains Punjabi forms, MEA paperwork, E-Migrate process in plain Punjabi. Bring your family for the consultation \u2014 we welcome elders. Many Nawanshahr families prefer Punjabi-only briefings; we are fluent and patient." },
 ];
@@ -112,7 +102,7 @@ export default function NawanshahrPage() {
           ]}
           image={{ src: "/shiva-manpower-nakodar-office-punjab.webp", alt: "Shiva Travel Manpower Consultants office near Nawanshahr" }}
           imageSeal={{ title: "Walk-in from Nawanshahr", subtitle: "40 mins to Nakodar office" }}
-          microChip={{ value: "4.9â˜…", label: "200+ Reviews" }}
+          microChip={{ value: "4.7★", label: "43 Reviews" }}
         />
 
         {/* ===== STATS BAR — floating overlap card ===== */}
@@ -130,7 +120,7 @@ export default function NawanshahrPage() {
             <div style={{ textAlign: "center", marginBottom: 56 }}>
               <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.75rem, 3vw, 2.25rem)", fontWeight: 700, color: "#0b1c30", marginBottom: 12 }}>Why Families from Nawanshahr Trust Shiva Travel</h2>
               <p style={{ fontFamily: "var(--font-body)", fontSize: 16, color: "#43474d", lineHeight: 1.7, maxWidth: 640, margin: "0 auto" }}>
-                Government licensed, zero fees, and decades of proven results for the Doaba region.
+                Government licensed, minimal & transparent charges, and two decades of proven results for the Doaba region. We also handle tourist and visit visas, passports and document attestation from the same office.
               </p>
             </div>
 
@@ -201,7 +191,7 @@ export default function NawanshahrPage() {
               </a>
             </div>
             <p style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "rgba(255,255,255,0.35)", marginTop: 24 }}>
-              Government Licensed | RA B-1794 | Zero Candidate Fees
+              Government Licensed | RA B-1794 | Transparent Charges
             </p>
           </div>
         </section>

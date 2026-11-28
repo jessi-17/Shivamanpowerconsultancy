@@ -6,9 +6,9 @@ import RelatedServices from "@/components/own/RelatedServices";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Pre-Departure Orientation & Briefing | Nakodar & Jalandhar | Shiva Travel",
+  title: { absolute: "Pre-Departure Orientation & Briefing | Nakodar & Jalandhar" },
   description:
-    "Pre-departure orientation training (PDOT) for overseas workers from Nakodar, Jalandhar. MEA-mandated pre-departure briefing covering worker rights, labour laws, cultural orientation, airport procedures, emergency contacts for Gulf & Europe jobs.",
+    "MEA-mandated pre-departure orientation (PDOT) for workers going to Gulf & Europe: rights, labour laws, culture, airport steps and emergency contacts. Nakodar.",
   keywords: [
     "pre-departure briefing nakodar",
     "pdot training jalandhar",

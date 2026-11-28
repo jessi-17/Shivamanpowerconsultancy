@@ -10,9 +10,10 @@ import VsThemComparison from "@/components/own/VsThemComparison";
 import EmployerLogoWall from "@/components/own/EmployerLogoWall";
 
 export const metadata: Metadata = {
-  title: "Visa Services | Work Visa Processing for Gulf & Europe | Nakodar & Jalandhar",
+  title: "Work Visa Services – Gulf & Europe | Nakodar",
   description:
-    "Visa processing guidance and overseas recruitment from Nakodar, Punjab. Work visa for UAE, Saudi Arabia, Qatar, Poland, Romania. E-Migrate, document attestation, and medical guidance. Government licensed agency.",
+    "Work visa processing & overseas recruitment from Nakodar, Punjab: UAE, Saudi, Qatar, Poland, Romania. E-Migrate, attestation & medical help. Govt-licensed.",
+  alternates: { canonical: "/services" },
 };
 
 export default function Services() {
@@ -35,7 +36,7 @@ export default function Services() {
           title="Global Mobility for Punjab's Skilled Workforce."
           highlight="Skilled Workforce."
           chips={["Recruitment", "Work Visas", "Attestation", "Pre-Departure"]}
-          description="Shiva Manpower Consultancy bridges the gap between local ambition and international opportunity. From ethical recruitment to post-departure care, we handle every step of your overseas migration journey."
+          description="Shiva Travel & Manpower Consultants bridges the gap between local ambition and international opportunity. From ethical recruitment to post-departure care, we handle every step of your overseas migration journey."
           stats={[
             { num: "5,000+", label: "Workers Placed" },
             { num: "20+", label: "Years Trusted" },
@@ -43,7 +44,7 @@ export default function Services() {
           ]}
           image={{ src: "/factory-worker-jobs-dubai-uae.jpg", alt: "Construction workers in Dubai placed by Shiva Manpower" }}
           imageSeal={{ title: "Govt-Licensed Recruiting Agent", subtitle: "MEA · RA B-1794 · Valid till 2027" }}
-          microChip={{ value: "4.9★", label: "200+ Reviews" }}
+          microChip={{ value: "4.7★", label: "43 Reviews" }}
         />
 
         <VerifiedPlacementsWall />
@@ -112,7 +113,7 @@ export default function Services() {
               {/* Right image */}
               <div style={{ flex: "1 1 360px", minWidth: 0, position: "relative" }}>
                 <div style={{ borderRadius: 16, overflow: "hidden", aspectRatio: "16/10" }}>
-                  <Image src="/carousel 4.webp" alt="Workers placed by Shiva Manpower Consultants" fill sizes="(max-width: 768px) 100vw, 45vw" style={{ objectFit: "cover" }} />
+                  <Image src="/carousel 4.webp" alt="Workers placed by Shiva Travel & Manpower Consultants" fill sizes="(max-width: 768px) 100vw, 45vw" style={{ objectFit: "cover" }} />
                 </div>
               </div>
             </div>

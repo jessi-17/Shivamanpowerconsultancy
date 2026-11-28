@@ -8,7 +8,7 @@ import PageHero from "@/components/own/PageHero";
 export const metadata: Metadata = {
   title: { absolute: "Fast GAMCA Medical for Gulf Jobs | Approved Centres Punjab" },
   description:
-    "Fast GAMCA medical test booking & assistance for Gulf jobs. GCC-approved centres for UAE, Saudi, Qatar, Kuwait, Bahrain, Oman visas — coordinated by Punjab's best govt-licensed manpower consultancy (RA B-1794).",
+    "GAMCA medical booking and help for Gulf jobs: GCC-approved centres for UAE, Saudi, Qatar, Kuwait, Bahrain & Oman visas. Govt-licensed agency RA B-1794.",
   keywords: [
     "gamca medical nakodar",
     "gamca medical test jalandhar",

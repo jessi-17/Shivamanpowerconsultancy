@@ -4,7 +4,7 @@ import SalaryCalculator from "./SalaryCalculator";
 export const metadata: Metadata = {
   title: { absolute: "Free Gulf Salary Calculator | UAE, Saudi, Qatar, Poland Earnings" },
   description:
-    "Free salary calculator for overseas jobs — estimate take-home pay in UAE, Saudi Arabia, Qatar, Kuwait, Poland & Romania. By Punjab's best govt-licensed manpower consultancy (RA B-1794).",
+    "Free calculator for overseas take-home pay in UAE, Saudi Arabia, Qatar, Kuwait, Poland & Romania. By Punjab's govt-licensed manpower consultancy (RA B-1794).",
   keywords: [
     "free gulf salary calculator",
     "best overseas salary estimate punjab",

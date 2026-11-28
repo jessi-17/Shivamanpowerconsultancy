@@ -4,9 +4,9 @@ import { breadcrumbJsonLd } from "../../_lib/breadcrumb";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "H-2B Visa Processing from India | Govt-Licensed RA B-1794 | Shiva Travel",
+  title: { absolute: "H-2B Visa Processing from India | Govt-Licensed RA B-1794" },
   description:
-    "End-to-end H-2B visa processing for US employers and Indian workers. Sourcing, on-site trade testing in Nakodar, DS-160 filing, consular interview coordination at US Consulates in Chennai, Mumbai, and New Delhi.",
+    "End-to-end H-2B visa processing for US employers and Indian workers: sourcing, trade testing in Nakodar, DS-160 filing and US consular interview support.",
   keywords: [
     "h-2b visa processing india",
     "h-2b recruitment agency punjab",

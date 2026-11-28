@@ -27,7 +27,7 @@ const MobileInlineCta = dynamic(() => import("@/components/own/MobileInlineCta")
 export const metadata: Metadata = {
   title: { absolute: "Best Manpower Consultancy in Punjab | Govt-Licensed Since 2002" },
   description:
-    "Best travel agent, immigration office & overseas recruitment agency in Punjab. Govt-licensed (RA B-1794), 20+ years, 4.9★. UAE, Saudi, Romania, Poland.",
+    "Best travel agent, immigration office & overseas recruitment agency in Punjab. Govt-licensed (RA B-1794), 20+ years, 4.7★. UAE, Saudi, Romania, Poland.",
   alternates: {
     canonical: "/",
   },

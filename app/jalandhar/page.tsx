@@ -9,9 +9,9 @@ import CityTrustGrid from "@/components/own/CityTrustGrid";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Manpower Consultancy Near Jalandhar | Shiva Travel & Manpower Consultants",
+  title: { absolute: "Manpower Consultancy & Travel Agent near Jalandhar" },
   description:
-    "Looking to work abroad from Jalandhar? Shiva Travel & Manpower Consultants — government licensed (RA B-1794), 20+ years experience. Dubai visa agent, Saudi Arabia, Qatar, Poland, Romania jobs. Minimal & transparent charges. Office just 20 min from Jalandhar on Jalandhar Road, Nakodar.",
+    "Work abroad from Jalandhar with a govt-licensed agency (RA B-1794). Dubai, Saudi, Qatar, Poland & Romania jobs. Minimal, transparent charges. 20 min to Nakodar.",
   keywords: [
     "manpower consultancy Jalandhar",
     "overseas recruitment agency Jalandhar",
@@ -29,27 +29,17 @@ export const metadata: Metadata = {
   },
 };
 
+// The business itself is described once, site-wide, in app/layout.tsx
+// (@id #organization). This page describes the service offered to Jalandhar.
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "EmploymentAgency",
-  name: "Shiva Travel & Manpower Consultants — Jalandhar Region",
+  "@type": "Service",
+  name: "Overseas recruitment & work visa services for Jalandhar",
+  serviceType: "Overseas recruitment",
   description:
     "Government licensed overseas recruitment agency serving Jalandhar, Punjab. Specializing in Gulf & European placements since 2002.",
   url: "https://shivatravelconsultant.in/jalandhar",
-  telephone: "+91-9814820432",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Golden Avenue, Near Sukhjeet Hospital, Jalandhar Road",
-    addressLocality: "Nakodar",
-    addressRegion: "Punjab",
-    postalCode: "144040",
-    addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 31.12,
-    longitude: 75.47,
-  },
+  provider: { "@id": "https://shivatravelconsultant.in/#organization" },
   areaServed: {
     "@type": "City",
     name: "Jalandhar",
@@ -76,17 +66,17 @@ const stats = [
 const trustReasons = [
   { title: "30 Minutes from BMC Chowk Jalandhar", desc: "Our Nakodar office on Jalandhar Road is 22 km from Jalandhar city. Direct PRTC and private buses every 15 minutes from Jalandhar Bus Stand (₹40, 30 min). Many Jalandhar workers visit Saturday mornings — finish consultation by lunch, return same day." },
   { title: "Trusted by 600+ Workers from Jalandhar District", desc: "Workers from Jalandhar Cantt, Adampur, Kartarpur, Phillaur, Nurmahal, Shahkot regularly come. We understand the Jalandhar worker profile — many have sports goods, factory or skilled trade experience that Gulf and Europe employers actively recruit." },
-  { title: "Jalandhar Skills â†’ Europe Salaries", desc: "Jalandhar sports goods, leather and manufacturing factory experience translates directly to Romania, Poland, Croatia skilled-worker shortlists — Europe salaries 4“6x your current Jalandhar wage. We position your CV for the right cluster." },
+  { title: "Jalandhar Skills → Europe Salaries", desc: "Jalandhar sports goods, leather and manufacturing factory experience translates directly to Romania, Poland, Croatia skilled-worker shortlists — Europe salaries 4–6x your current Jalandhar wage. We position your CV for the right cluster." },
   { title: "Govt-Licensed RA B-1794 (Verify Yourself)", desc: "Issued by Ministry of External Affairs, valid through June 2027. E-Migrate registered, ALMRA Punjab member. Verifiable on emigrate.gov.in. Many Jalandhar agents claim 'licensed' — verify ours directly on the official portal." },
-  { title: "Driver Profiles for Saudi NEOM & Qatar", desc: "Jalandhar district has a high concentration of HMV/HTV license holders. We have direct tie-ups with Saudi NEOM contractors, Qatar Lusail construction companies, UAE logistics firms — heavy vehicle drivers earn ₹55k“80k monthly + accommodation." },
+  { title: "Driver Profiles for Saudi NEOM & Qatar", desc: "Jalandhar district has a high concentration of HMV/HTV license holders. We have direct tie-ups with Saudi NEOM contractors, Qatar Lusail construction companies, UAE logistics firms — heavy vehicle drivers earn ₹55k–80k monthly + accommodation." },
   { title: "Family-First Consultations", desc: "Bring your family \u2014 parents, spouse, in-laws. We sit with everyone, answer all questions in Hindi/Punjabi/English. Many Jalandhar families want collective decisions on overseas placement \u2014 we welcome this approach." },
 ];
 
 const faqs = [
-  { q: "How do I reach Shiva Travel from Jalandhar?", a: "From Jalandhar Bus Stand take any Jalandharâ†’Nakodar bus (PRTC or private, every 15 min, ₹40, 30 minutes). Get off at Nakodar Golden Avenue stop and walk 2 minutes to our office near Sukhjeet Hospital. By private vehicle: take Jalandhar“Nakodar road via Lambra, 22 km, ~30 minutes." },
+  { q: "How do I reach Shiva Travel from Jalandhar?", a: "From Jalandhar Bus Stand take any Jalandhar→Nakodar bus (PRTC or private, every 15 min, ₹40, 30 minutes). Get off at Nakodar Golden Avenue stop and walk 2 minutes to our office near Sukhjeet Hospital. By private vehicle: take Jalandhar–Nakodar road via Lambra, 22 km, ~30 minutes." },
   { q: "Are there overseas jobs suited for sports goods factory workers from Jalandhar?", a: "Yes. Sports goods experience translates well to factory and manufacturing jobs in Poland and Romania (food processing, packaging, leather, sports equipment). UAE construction and Saudi NEOM projects also welcome workers with manufacturing background. Bring your work experience certificate — employers value documented factory tenure." },
   { q: "Can someone from Adampur, Kartarpur or Phillaur also use your services?", a: "Of course. Adampur is 15 km from our office, Kartarpur 18 km, Phillaur 22 km. Workers from across Jalandhar district — Cantt, Phillaur, Nurmahal, Shahkot, Sham Chaurasi — regularly visit us. Many catch the morning bus, finish consultation by lunch, and return same day." },
-  { q: "I have a heavy vehicle license — which Gulf country pays the most?", a: "For HMV/HTV drivers, Saudi NEOM project (SAR 4,000“6,000/month, ~₹90k“1.3L INR) and Qatar Lusail construction (QR 2,500“3,500, ~₹60k“80k INR) are the highest-paying. Accommodation, transport, food typically free. You'll need valid Indian heavy vehicle license + 2+ years experience." },
+  { q: "I have a heavy vehicle license — which Gulf country pays the most?", a: "For HMV/HTV drivers, Saudi NEOM project (SAR 4,000–6,000/month, ~₹90k–1.3L INR) and Qatar Lusail construction (QR 2,500–3,500, ~₹60k–80k INR) are the highest-paying. Accommodation, transport, food typically free. You'll need valid Indian heavy vehicle license + 2+ years experience." },
   { q: "What are the fees for overseas placement from Jalandhar?", a: "Service charges are minimal, transparent, and posted in our Nakodar office. Every cost — application, GAMCA medical, visa stamping, ticket — explained upfront before deposit. Follows Indian government regulations. No hidden commissions, no broker fees, no surprise deductions." },
   { q: "Is Shiva Travel a genuine licensed agency?", a: "Yes — we hold RA License B-1794/PUN/PER/100/5/10094/2022 from the Ministry of External Affairs, valid through June 2027. E-Migrate registered, ALMRA Punjab member. Verify our license directly on the official eMigrate.gov.in portal — unique to our agency." },
 ];
@@ -135,7 +125,7 @@ export default function JalandharPage() {
           ]}
           image={{ src: "/shiva-manpower-nakodar-office-punjab.webp", alt: "Shiva Travel Manpower Consultants office near Jalandhar" }}
           imageSeal={{ title: "Walk-in from Jalandhar City", subtitle: "20 mins drive · Nakodar office" }}
-          microChip={{ value: "4.9â˜…", label: "200+ Reviews" }}
+          microChip={{ value: "4.7★", label: "43 Reviews" }}
         />
 
         {/* ===== STATS BAR — floating overlap card ===== */}
@@ -153,7 +143,7 @@ export default function JalandharPage() {
             <div style={{ textAlign: "center", marginBottom: 56 }}>
               <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.75rem, 3vw, 2.25rem)", fontWeight: 700, color: "#0b1c30", marginBottom: 12 }}>Why Families from Jalandhar Trust Shiva Travel</h2>
               <p style={{ fontFamily: "var(--font-body)", fontSize: 16, color: "#43474d", lineHeight: 1.7, maxWidth: 640, margin: "0 auto" }}>
-                Government licensed, transparent charges, and decades of proven results for the Doaba region.
+                Government licensed, transparent charges, and decades of proven results for the Doaba region. We also handle tourist and visit visas, passports and document attestation from the same office.
               </p>
             </div>
 

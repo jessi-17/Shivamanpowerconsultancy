@@ -5,7 +5,7 @@ import { breadcrumbJsonLd } from "../../_lib/breadcrumb";
 export const metadata: Metadata = {
   title: { absolute: "How to Verify a Govt-Licensed RA Agency in India (2026 Guide)" },
   description:
-    "Step-by-step guide to verify any overseas recruitment agent's MEA license on the official eMigrate portal. Avoid fraud, scams, and unlicensed sub-agents. Updated for 2026.",
+    "Step-by-step guide to checking an overseas recruitment agent's MEA licence on the official eMigrate portal. Avoid scams and unlicensed sub-agents. Updated 2026.",
   alternates: { canonical: "/guides/how-to-verify-licensed-ra-agency" },
 };
 

@@ -13,7 +13,7 @@ import {
 
 const officeImages = [
   { src: "/shiva-manpower-support-team.webp", alt: "Shiva Travel & Manpower Consultants Nakodar office front" },
-  { src: "/carousel 1.webp", alt: "Shiva Manpower Consultants Nakodar office" },
+  { src: "/carousel 1.webp", alt: "Shiva Travel & Manpower Consultants Nakodar office" },
   { src: "/carousel 2.webp", alt: "Shiva Travel recruitment team Jalandhar" },
   { src: "/carousel 3.webp", alt: "Overseas placement process at Shiva Manpower" },
   { src: "/carousel 4.webp", alt: "Shiva Travel Manpower Consultants team" },
@@ -106,7 +106,7 @@ export default function LocalCTA() {
             lineHeight: 1.7, maxWidth: 520, marginBottom: 28,
           }}>
             For over two decades, families across Jalandhar, Nakodar, Kapurthala, and the entire
-            Doaba belt have trusted Shiva Manpower Consultancy for safe, legal, and
+            Doaba belt have trusted Shiva Travel & Manpower Consultants for safe, legal, and
             verified overseas placements. We are your neighbours,
             rooted in this community, accountable to every family we serve.
           </p>
@@ -115,7 +115,7 @@ export default function LocalCTA() {
           <div style={{ display: "flex", flexDirection: "column", gap: 14, marginBottom: 32 }}>
             {[
               "Walk-in office in Nakodar. Meet us face to face.",
-              "Zero fraud cases in 25+ years of operations",
+              "Zero fraud cases in 20+ years of operations",
               "Families recommend us to families. That's our marketing.",
             ].map((point) => (
               <div key={point} style={{ display: "flex", alignItems: "flex-start", gap: 10 }}>

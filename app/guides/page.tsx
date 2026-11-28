@@ -4,9 +4,9 @@ import { breadcrumbJsonLd } from "../_lib/breadcrumb";
 import SlimHero from "@/components/own/SlimHero";
 
 export const metadata: Metadata = {
-  title: { absolute: "Overseas Job Guides for Indian Workers | Shiva Travel" },
+  title: "Overseas Job Guides for Indian Workers",
   description:
-    "In-depth guides on overseas recruitment, work visa processes, GAMCA medical, E-Migrate clearance, and how to verify govt-licensed RA agencies. Authoritative content for Indian workers seeking jobs in UAE, Saudi, Qatar, Poland, Romania.",
+    "Guides for Indian workers on overseas recruitment, work visas, GAMCA medical, E-Migrate and verifying govt-licensed RA agencies for Gulf and Europe jobs.",
   alternates: { canonical: "/guides" },
 };
 

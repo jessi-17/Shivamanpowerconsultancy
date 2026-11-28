@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: { absolute: "Best Overseas Job Blog Punjab | Gulf & Europe Visa Guides" },
   description:
-    "Punjab's best blog on overseas jobs, work visa tips, salary expectations & worker rights. Expert guides for UAE, Saudi, Qatar, Kuwait, Poland & Romania candidates — from Nakodar's govt-licensed recruitment agency.",
+    "Guides on overseas jobs, work visas, salaries & worker rights for UAE, Saudi, Qatar, Kuwait, Poland & Romania, from Nakodar's govt-licensed agency.",
   alternates: { canonical: "/blog" },
 };
 
@@ -148,14 +148,14 @@ export default async function Blog() {
                 marginBottom: 32, maxWidth: 480,
               }}>
                 Expert-written guides on overseas employment, visa processes,
-                salary benchmarks, and worker rights — backed by 25+ years
+                salary benchmarks, and worker rights — backed by 20+ years
                 of recruitment experience.
               </p>
 
               <div className="blog-hero-stats" style={{ display: "flex", gap: 40 }}>
                 {[
                   { num: "12+", label: "Expert Guides" },
-                  { num: "25+", label: "Years Experience" },
+                  { num: "20+", label: "Years Experience" },
                   { num: "6", label: "Countries Covered" },
                 ].map((s) => (
                   <div key={s.label}>

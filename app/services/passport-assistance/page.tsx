@@ -6,9 +6,9 @@ import RelatedServices from "@/components/own/RelatedServices";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Passport Assistance Services | New Passport & Renewal | Nakodar & Jalandhar",
+  title: { absolute: "Passport Assistance – New Passport & Renewal | Nakodar" },
   description:
-    "Passport assistance services from Nakodar, Jalandhar — new passport applications, renewal, ECR to ECNR conversion, name corrections, address changes. Complete guidance for Passport Seva Kendra applications. Licensed agency RA B-1794.",
+    "Passport help from Nakodar: new passports, renewals, ECR to ECNR conversion, name and address corrections for Passport Seva Kendra. Licensed agency RA B-1794.",
   keywords: [
     "passport assistance nakodar",
     "passport help jalandhar",

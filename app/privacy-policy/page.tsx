@@ -7,7 +7,7 @@ const LAST_UPDATED = "30 April 2026";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy policy for Shiva Travel & Manpower Consultants. How we collect, use, share, and protect your personal information when you use our website or apply for overseas jobs through us.",
+    "Privacy policy of Shiva Travel & Manpower Consultants: how we collect, use, share and protect your data when you use our website or apply for jobs abroad.",
   alternates: { canonical: `${SITE_URL}/privacy-policy` },
   openGraph: {
     title: "Privacy Policy | Shiva Travel & Manpower Consultants",

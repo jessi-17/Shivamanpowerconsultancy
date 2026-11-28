@@ -6,9 +6,9 @@ import SalaryCalcCTA from "@/components/own/SalaryCalcCTA";
 import RelatedVisas from "@/components/own/RelatedVisas";
 
 export const metadata: Metadata = {
-  title: "UAE & Dubai Visa Services in Nakodar | Work Permit | Shiva Travel",
+  title: { absolute: "UAE & Dubai Visa Services in Nakodar | Work Permit" },
   description:
-    "Get UAE & Dubai work visa, employment visa, and work permit from Nakodar, Punjab. GAMCA medical, attestation, E-Migrate registration. Government licensed consultant. Visit Shiva Travel & Manpower Consultants.",
+    "UAE & Dubai work visa, employment visa & work permit from Nakodar, Punjab. GAMCA medical, attestation, E-Migrate registration. Govt-licensed consultant.",
   keywords:
     "dubai visa nakodar, UAE work visa Punjab, dubai visa consultant nakodar, UAE work permit from India, dubai employment visa, UAE visa agent nakodar, dubai work permit punjab, GAMCA medical nakodar",
   alternates: {
@@ -111,7 +111,7 @@ export default function UAEVisaPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([
           { name: "Home", href: "/" },
-          { name: "Visa Services", href: "/visa" },
+          { name: "Visa Services", href: "/services" },
           { name: "UAE Visa", href: "/visa/uae" },
         ])) }}
       />

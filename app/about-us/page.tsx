@@ -7,11 +7,12 @@ import BigQuote from "@/components/own/BigQuote";
 import VsThemComparison from "@/components/own/VsThemComparison";
 import EmployerLogoWall from "@/components/own/EmployerLogoWall";
 import EditorialTimeline from "@/components/own/EditorialTimeline";
+import IndiaNetworkMap from "@/components/own/IndiaNetworkMap";
 
 export const metadata: Metadata = {
   title: { absolute: "Best Govt-Licensed Manpower Consultancy in Punjab | About Us" },
   description:
-    "About Punjab's best travel agent, immigration office & overseas recruitment agency. Govt-licensed (RA B-1794), ALMRA member, 5,000+ placed across UAE, Saudi, Romania, Poland since 2002.",
+    "About Shiva Travel & Manpower Consultants, Nakodar: govt-licensed (RA B-1794) travel agent & recruitment agency. ALMRA member, 5,000+ placed since 2002.",
   alternates: { canonical: "/about-us" },
 };
 
@@ -61,7 +62,7 @@ export default function AboutUs() {
           ]}
           image={{ src: "/shiva-manpower-nakodar-office-punjab.webp", alt: "Shiva Travel Manpower Consultants office in Nakodar, Punjab" }}
           imageSeal={{ title: "Founded by Tarsem Lal · 2002", subtitle: "ALMRA Punjab · MEA RA B-1794" }}
-          microChip={{ value: "4.9★", label: "200+ Reviews" }}
+          microChip={{ value: "4.7★", label: "43 Reviews" }}
         />
 
         <BigQuote
@@ -77,25 +78,8 @@ export default function AboutUs() {
           }}
         />
 
-        {/* ===== BEST SERVICE BANNER ===== */}
-        <section style={{ padding: "60px 0", borderBottom: "1px solid #e5e7eb" }}>
-          <div style={{ maxWidth: 1300, margin: "0 auto", padding: "0 32px", display: "flex", alignItems: "center", gap: 48, flexWrap: "wrap" }}>
-            <div style={{ flex: "1 1 500px", minWidth: 0 }}>
-              <h2 style={{ fontFamily: "var(--font-display)", fontSize: "clamp(1.5rem, 3vw, 2rem)", fontWeight: 700, color: "#0b1c30", marginBottom: 16 }}>Trusted Service Across India</h2>
-              <p style={{ fontFamily: "var(--font-body)", fontSize: 15, color: "#43474d", lineHeight: 1.7, maxWidth: 560 }}>
-                Local expertise meets global excellence. Our Nakodar headquarters serves as the central hub for thousands of families across India who trust us for a reliable travel agency experience and seamless documentation.
-              </p>
-            </div>
-            <div style={{ flex: "0 0 auto", display: "flex", gap: 40, flexWrap: "wrap" }}>
-              {[{ value: "20+", label: "Years" }, { value: "5,000+", label: "Workers Placed" }, { value: "12+", label: "Countries" }, { value: "100%", label: "Transparent Fees" }].map((s) => (
-                <div key={s.label} style={{ textAlign: "center" }}>
-                  <div style={{ fontFamily: "var(--font-display)", fontSize: 28, fontWeight: 800, color: "#001f5d", lineHeight: 1 }}>{s.value}</div>
-                  <div style={{ fontFamily: "var(--font-body)", fontSize: 11, fontWeight: 600, color: "#64748b", letterSpacing: "0.05em", textTransform: "uppercase", marginTop: 4 }}>{s.label}</div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        {/* ===== RECRUITMENT NETWORK MAP ===== */}
+        <IndiaNetworkMap />
 
         <VsThemComparison
           kicker="The Difference"
@@ -107,7 +91,7 @@ export default function AboutUs() {
             { criterion: "MEA RA License", us: "RA B-1794, valid till 2027", middle: "None", right: "Not applicable" },
             { criterion: "E-Migrate Filing", us: "Under our RA registration", middle: "Often fake or skipped", right: "You file yourself" },
             { criterion: "Employer Verification", us: "Before any contract signed", middle: "Rarely — fake jobs common", right: "Up to you to verify" },
-            { criterion: "Charges", us: "Minimal & transparent, in writing", middle: "Hidden + 3“5× higher", right: "Govt visa fee only" },
+            { criterion: "Charges", us: "Minimal & transparent, in writing", middle: "Hidden + 3–5× higher", right: "Govt visa fee only" },
             { criterion: "If Visa Fails", us: "Refund policy in writing", middle: "Money lost", right: "Not applicable" },
             { criterion: "Legal Recourse", us: "MEA + Indian courts", middle: "Agent disappears", right: "Minimal" },
           ]}

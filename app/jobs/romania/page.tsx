@@ -6,9 +6,10 @@ import SalaryCalcCTA from "@/components/own/SalaryCalcCTA";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Jobs in Romania | Factory, Construction & Agriculture Work for Indians",
+  title: { absolute: "Jobs in Romania | Factory, Construction & Agriculture Work for Indians" },
   description:
-    "Find factory, construction, and agriculture jobs in Romania through Shiva Travel & Manpower Consultants. EU work permit with Schengen access. Government licensed recruitment. No hidden fees.",
+    "Factory, construction & agriculture jobs in Romania for Indian workers. EU work permit with Schengen access. Govt-licensed recruitment. No hidden fees.",
+  alternates: { canonical: "/jobs/romania" },
 };
 
 const jobCategories = [
@@ -96,7 +97,7 @@ export default function JobsInRomania() {
           primaryCta={{ label: "Apply Now — It's Free", href: "/contactus" }}
           stats={[
             { num: "500+", label: "Placed in Romania" },
-            { num: "RON 3“5K", label: "Avg Monthly" },
+            { num: "RON 3–5K", label: "Avg Monthly" },
             { num: "EU", label: "Member State" },
           ]}
           image={{ src: "/romania-jobs-shiva-manpower.webp", alt: "Romania job opportunities — factory and construction work" }}
@@ -273,7 +274,7 @@ export default function JobsInRomania() {
               Ready to Start Your<br />Career in Romania?
             </h2>
             <p style={{ fontFamily: "var(--font-body)", fontSize: 16, color: "rgba(255,255,255,0.6)", lineHeight: 1.7, marginBottom: 36, maxWidth: 480, margin: "0 auto 36px" }}>
-              Walk in to our office at Golden Avenue, Nakodar or call us today. No fees. No hidden charges. Government licensed recruitment. EU work permit.
+              Walk in to our office at Golden Avenue, Nakodar or call us today. Minimal, transparent charges. No hidden fees. Government licensed recruitment. EU work permit.
             </p>
             <div style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
               <Link href="/contactus" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "#ffffff", color: "#1e40af", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>

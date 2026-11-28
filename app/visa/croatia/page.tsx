@@ -7,9 +7,9 @@ import RelatedVisas from "@/components/own/RelatedVisas";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Croatia Visa & Work Permit in Nakodar | Shiva Travel Consultants",
+  title: "Croatia Visa & Work Permit in Nakodar",
   description:
-    "Get Croatia work visa and work permit from Nakodar, Punjab. EU member country with Schengen access. Construction, tourism, agriculture jobs. Government licensed consultant. Shiva Travel & Manpower Consultants.",
+    "Croatia work visa & work permit from Nakodar, Punjab. EU country with Schengen access: construction, tourism & agriculture jobs. Govt-licensed consultant.",
   keywords:
     "croatia visa nakodar, croatia work permit Punjab, croatia visa consultant, croatia work visa India, croatia jobs from Punjab, croatia EU work permit nakodar",
   alternates: {
@@ -102,7 +102,7 @@ export default function CroatiaVisaPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([
           { name: "Home", href: "/" },
-          { name: "Visa Services", href: "/visa" },
+          { name: "Visa Services", href: "/services" },
           { name: "Croatia Visa", href: "/visa/croatia" },
         ])) }}
       />

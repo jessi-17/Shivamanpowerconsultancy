@@ -6,9 +6,9 @@ import SalaryCalcCTA from "@/components/own/SalaryCalcCTA";
 import RelatedVisas from "@/components/own/RelatedVisas";
 
 export const metadata: Metadata = {
-  title: "Poland Visa & Work Permit in Nakodar | Shiva Travel Consultants",
+  title: "Poland Visa & Work Permit in Nakodar",
   description:
-    "Apply for Poland visa & work permit from Nakodar, Punjab. Type A work permit, seasonal permits, Schengen access. Government licensed consultant. No hidden fees. Shiva Travel & Manpower Consultants.",
+    "Poland visa & work permit from Nakodar, Punjab: Type A and seasonal permits with Schengen access. Govt-licensed consultant, no hidden fees.",
   keywords:
     "poland visa in nakodar, poland work permit Punjab, poland visa consultant nakodar, poland work visa from India, poland work permit agent nakodar, poland visa Punjab, poland job visa nakodar",
   alternates: {
@@ -68,7 +68,7 @@ const faqs = [
   { q: "Do I need to know Polish language?", a: "Not for most manual and factory jobs. Employers provide on-site training and many workplaces have multilingual supervisors. However, learning basic Polish phrases helps with daily life. We provide a basic language guide during pre-departure briefing." },
   { q: "Can I bring my family to Poland?", a: "Yes. After you receive your residence card (Karta Pobytu) in Poland, you can apply for family reunification. Your spouse and children under 18 can join you with a dependent visa. They may also be eligible to work in Poland." },
   { q: "What types of jobs are available in Poland for Indians?", a: "Poland has high demand for construction workers, welders, factory operators, warehouse staff, truck drivers, farm workers, and food processing workers. We match your skills to the right employer in Poland." },
-  { q: "Is there any fee to apply through Shiva Travel Consultants?", a: "We maintain minimal and transparent charges with no hidden fees. The Polish employer bears most recruitment and work permit costs as per Indian government regulations." },
+  { q: "Is there any fee to apply through Shiva Travel & Manpower Consultants?", a: "We maintain minimal and transparent charges with no hidden fees. The Polish employer bears most recruitment and work permit costs as per Indian government regulations." },
 ];
 
 const serviceJsonLd = {
@@ -117,7 +117,7 @@ export default function PolandVisaPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([
           { name: "Home", href: "/" },
-          { name: "Visa Services", href: "/visa" },
+          { name: "Visa Services", href: "/services" },
           { name: "Poland Visa", href: "/visa/poland" },
         ])) }}
       />
@@ -172,7 +172,7 @@ export default function PolandVisaPage() {
 
             <div style={{ flex: "1 1 440px", minWidth: 0, position: "relative" }}>
               <div style={{ position: "relative", borderRadius: 16, overflow: "hidden", aspectRatio: "4/3" }}>
-                <Image src="/shiva-manpower-nakodar-office-punjab.webp" alt="Poland visa and work permit services at Shiva Travel Consultants Nakodar" fill sizes="(max-width: 768px) 100vw, 50vw" style={{ objectFit: "cover" }} priority />
+                <Image src="/shiva-manpower-nakodar-office-punjab.webp" alt="Poland visa and work permit services at Shiva Travel & Manpower Consultants Nakodar" fill sizes="(max-width: 768px) 100vw, 50vw" style={{ objectFit: "cover" }} priority />
               </div>
               <div style={{ position: "absolute", bottom: -20, right: 24, backgroundColor: "#1e40af", borderRadius: 12, padding: "20px 28px", boxShadow: "0 8px 32px rgba(0,12,47,0.3)" }}>
                 <div style={{ fontFamily: "var(--font-display)", fontSize: 28, fontWeight: 800, color: "#fff", lineHeight: 1 }}>2-3</div>
@@ -289,7 +289,7 @@ export default function PolandVisaPage() {
                 Our streamlined 6-step process takes you from your first visit to our Nakodar office to landing in Poland in about 2-3 months. We handle all paperwork, employer coordination, and embassy procedures.
               </p>
               <div style={{ position: "relative", borderRadius: 16, overflow: "hidden", aspectRatio: "4/3" }}>
-                <Image src="/shiva-manpower-nakodar-office-punjab.webp" alt="Shiva Travel Consultants Nakodar office — Poland visa processing" fill sizes="(max-width: 768px) 100vw, 40vw" style={{ objectFit: "cover" }} />
+                <Image src="/shiva-manpower-nakodar-office-punjab.webp" alt="Shiva Travel & Manpower Consultants Nakodar office — Poland visa processing" fill sizes="(max-width: 768px) 100vw, 40vw" style={{ objectFit: "cover" }} />
               </div>
             </div>
 

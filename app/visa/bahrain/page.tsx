@@ -7,9 +7,9 @@ import RelatedVisas from "@/components/own/RelatedVisas";
 import PageHero from "@/components/own/PageHero";
 
 export const metadata: Metadata = {
-  title: "Bahrain Visa & Work Permit in Nakodar | Shiva Travel Consultants",
+  title: "Bahrain Visa & Work Permit in Nakodar",
   description:
-    "Get Bahrain work visa, flexi permit, and work permit through Shiva Travel & Manpower Consultants, Nakodar. GAMCA medical, attestation, and complete visa processing. Licensed recruitment RA B-1794.",
+    "Bahrain work visa, flexi permit & work permit from Nakodar, Punjab. GAMCA medical, attestation and full visa processing. Licensed recruitment agency RA B-1794.",
   keywords: [
     "bahrain visa nakodar",
     "bahrain work visa Punjab",
@@ -110,7 +110,7 @@ export default function BahrainVisa() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([
           { name: "Home", href: "/" },
-          { name: "Visa Services", href: "/visa" },
+          { name: "Visa Services", href: "/services" },
           { name: "Bahrain Visa", href: "/visa/bahrain" },
         ])) }}
       />
@@ -135,7 +135,7 @@ export default function BahrainVisa() {
             { num: "0%", label: "Income Tax" },
             { num: "Flexi", label: "Permit Available" },
           ]}
-          image={{ src: "/shiva-manpower-nakodar-office-punjab.webp", alt: "Bahrain visa services at Shiva Travel Consultants Nakodar" }}
+          image={{ src: "/shiva-manpower-nakodar-office-punjab.webp", alt: "Bahrain visa services at Shiva Travel & Manpower Consultants Nakodar" }}
           imageSeal={{ title: "Bahrain Visa Specialist", subtitle: "Work Visa · Flexi Permit · GAMCA" }}
           microChip={{ value: "0%", label: "Income Tax" }}
         />
@@ -238,7 +238,7 @@ export default function BahrainVisa() {
                 Our streamlined 6-step process takes you from consultation to arrival in Bahrain. We handle GAMCA medical, attestation, E-Migrate, and LMRA registration for both work visas and Flexi Permits.
               </p>
               <div style={{ position: "relative", borderRadius: 16, overflow: "hidden", aspectRatio: "4/3" }}>
-                <Image src="/shiva-manpower-nakodar-office-punjab.webp" alt="Bahrain visa processing at Shiva Travel Consultants" fill sizes="(max-width: 768px) 100vw, 40vw" style={{ objectFit: "cover" }} />
+                <Image src="/shiva-manpower-nakodar-office-punjab.webp" alt="Bahrain visa processing at Shiva Travel & Manpower Consultants" fill sizes="(max-width: 768px) 100vw, 40vw" style={{ objectFit: "cover" }} />
               </div>
             </div>
 

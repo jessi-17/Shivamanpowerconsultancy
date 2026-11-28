@@ -8,9 +8,9 @@ import PageHero from "@/components/own/PageHero";
 import FlagIcon from "@/components/own/FlagIcon";
 
 export const metadata: Metadata = {
-  title: "Schengen Visa Services in Nakodar | Europe Work Visa | Shiva Travel & Manpower Consultants",
+  title: { absolute: "Schengen Visa Services in Nakodar | Europe Work Visa" },
   description:
-    "Apply for Schengen visa from Nakodar, Punjab. Work visa for 27 European countries — Poland, Romania, Croatia, Malta, Hungary, Czech Republic. Government licensed consultant. No hidden fees. Visit Shiva Travel & Manpower Consultants office in Nakodar.",
+    "Schengen work visa from Nakodar, Punjab for Poland, Romania, Croatia, Malta, Hungary & Czech Republic. Govt-licensed consultant, no hidden fees.",
   keywords: [
     "schengen visa nakodar",
     "schengen visa consultant nakodar",
@@ -350,7 +350,7 @@ export default function SchengenVisaPage() {
               Visit us at <strong style={{ color: "rgba(255,255,255,0.85)" }}>Golden Avenue, Jalandhar Road, Nakodar, Punjab</strong> or call us today.
             </p>
             <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "rgba(255,255,255,0.5)", lineHeight: 1.7, marginBottom: 36, maxWidth: 480, margin: "0 auto 36px" }}>
-              No fees. No hidden charges. Government licensed recruitment. Schengen work visa for 27 European countries.
+              Minimal, transparent charges. No hidden fees. Government licensed recruitment. Schengen work visa for 27 European countries.
             </p>
             <div style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
               <Link href="/contactus" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "#ffffff", color: "#1e40af", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>

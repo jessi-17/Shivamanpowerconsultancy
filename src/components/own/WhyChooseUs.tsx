@@ -121,7 +121,7 @@ export default function WhyChooseUs() {
               e.currentTarget.style.boxShadow = "none";
             }}
           >
-            Apply For Active Vacancies â†’
+            Apply For Active Vacancies →
           </a>
         </div>
 
