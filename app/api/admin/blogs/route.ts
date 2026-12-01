@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { requireAdmin } from "../../../_lib/adminAuth";
 import { readBlogs, writeBlogs, type BlogPost } from "./store";
+import { normalizeSlug, titleToSlug } from "../../../_lib/slug";
 
 export async function GET(req: NextRequest) {
   const denied = await requireAdmin(req);
@@ -23,12 +24,8 @@ export async function POST(req: NextRequest) {
 
   const blogs = await readBlogs();
 
-  const slug =
-    (body.slug && String(body.slug).trim()) ||
-    body.title
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-|-$/g, "");
+  // A typed slug may be a path or URL ("/blog/my-post"); store only "my-post".
+  const slug = normalizeSlug(body.slug) || titleToSlug(body.title);
 
   if (!slug) {
     return NextResponse.json(
