@@ -3,7 +3,7 @@ import Link from "next/link";
 import { breadcrumbJsonLd } from "../_lib/breadcrumb";
 import SalaryCalcCTA from "@/components/own/SalaryCalcCTA";
 import { readPublicDemands } from "../api/admin/demands/store";
-import { readOffer } from "../api/admin/offer/store";
+import { readPublicOffer } from "../api/admin/offer/store";
 import { DemandCard, DemandsEmpty } from "@/components/own/DemandCard";
 import SidePosterRails from "@/components/own/SidePosterRails";
 import DemandsTicker from "@/components/own/DemandsTicker";
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 
 export default async function CurrentDemands() {
   const demands = await readPublicDemands();
-  const offer = await readOffer("gulf");
+  const offer = await readPublicOffer("gulf");
   return (
     <>
       <script

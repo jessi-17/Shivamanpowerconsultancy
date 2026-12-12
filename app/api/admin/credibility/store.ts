@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { readState, writeState, hasDb } from "../../../_lib/contentStore";
+import { isHiddenImage } from "../../../_lib/hiddenContent";
 
 const SEED_PATH = path.join(process.cwd(), "app/_lib/data/credibility.json");
 const STATE_KEY = "credibility";
@@ -83,6 +84,17 @@ export async function readFile(): Promise<CredibilityFile> {
     }
   }
   return readSeed();
+}
+
+/* Public pages only: drop visa stamps and airport photos whose image is hidden.
+   Never use this in /admin: admin saves write the whole file back. */
+export async function readPublicFile(): Promise<CredibilityFile> {
+  const file = await readFile();
+  return {
+    ...file,
+    visaStamps: file.visaStamps.filter((it) => !isHiddenImage(it.img)),
+    airportPhotos: file.airportPhotos.filter((it) => !isHiddenImage(it.img)),
+  };
 }
 
 export async function writeFile(file: CredibilityFile) {

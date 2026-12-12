@@ -6,13 +6,11 @@ import { useIsMobile } from "@/hooks/useIsMobile";
 
 const images = [
   "/WhatsApp Image 2026-05-09 at 5.04.42 PM.jpeg",
-  "/WhatsApp Image 2026-05-09 at 5.07.06 PM.jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.06 PM (3).jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.07 PM.jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.07 PM (1).jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.07 PM (2).jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.07 PM (3).jpeg",
-  "/WhatsApp Image 2026-05-09 at 5.07.07 PM (4).jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.07 PM (5).jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.07 PM (6).jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.07 PM (7).jpeg",

@@ -6,8 +6,7 @@ import FlagIcon from "./FlagIcon";
 
 // Real client placements — edit names/countries as needed
 const placements = [
-  { name: "Narinder Pal Singh", country: "Romania", flag: "🇷🇴", image: "/WhatsApp Image 2026-05-09 at 5.07.06 PM.jpeg", time: "2 min ago" },
-  { name: "Vijay Kumar", country: "Dubai", flag: "🇦🇪", image: "/WhatsApp Image 2026-05-09 at 5.07.07 PM (15).jpeg", time: "12 min ago" },
+  { name: "Narinder Pal", country: "Romania", flag: "🇷🇴", image: "/WhatsApp Image 2026-05-09 at 5.07.07 PM (15).jpeg", time: "12 min ago" },
   { name: "Manjit Singh", country: "Poland", flag: "🇵🇱", image: "/WhatsApp Image 2026-05-09 at 5.07.07 PM (5).jpeg", time: "28 min ago" },
   { name: "Harpreet Singh", country: "Saudi Arabia", flag: "🇸🇦", image: "/WhatsApp Image 2026-05-09 at 5.07.07 PM (8).jpeg", time: "45 min ago" },
   { name: "Sukhdev Singh", country: "Bulgaria", flag: "🇧🇬", image: "/WhatsApp Image 2026-05-09 at 5.04.42 PM.jpeg", time: "1 hr ago" },

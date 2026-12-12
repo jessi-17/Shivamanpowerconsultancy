@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { readFile as readCredibility } from "../api/admin/credibility/store";
+import { readPublicFile as readCredibility } from "../api/admin/credibility/store";
 import styles from "@/components/own/homedemo/homedemo.module.css";
 import { fontVars } from "@/components/own/homedemo/fonts";
 import { yearsInBusiness } from "@/components/own/homedemo/contact";

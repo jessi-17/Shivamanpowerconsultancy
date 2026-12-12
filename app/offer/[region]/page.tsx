@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { readOffer, type Region } from "../../api/admin/offer/store";
+import { readPublicOffer, type Region } from "../../api/admin/offer/store";
 import { readPublicDemands } from "../../api/admin/demands/store";
 import OfferClient from "./OfferClient";
 
@@ -32,7 +32,7 @@ export default async function OfferRegionPage({
   const { region } = await params;
   if (!VALID_REGIONS.includes(region as Region)) notFound();
 
-  const offer = await readOffer(region as Region);
+  const offer = await readPublicOffer(region as Region);
   const demands = await readPublicDemands();
   return <OfferClient offer={offer} demands={demands} region={region as Region} />;
 }

@@ -2,6 +2,7 @@ import { head } from "@vercel/blob";
 import fs from "fs";
 import path from "path";
 import { readState, writeState, hasDb } from "../../../_lib/contentStore";
+import { isHiddenImage } from "../../../_lib/hiddenContent";
 
 const BLOB_PATH = "data/offer.json";
 const SEED_PATH = path.join(process.cwd(), "app/_lib/data/offer.json");
@@ -135,4 +136,24 @@ export async function readOffer(region: Region): Promise<OfferContent> {
 
 export async function readOfferAll(): Promise<OfferFile> {
   return readFile();
+}
+
+/* Public pages only: the same data without hidden images. Never use these in
+   /admin: admin saves write the whole file back. */
+function withoutHiddenImages(o: OfferContent): OfferContent {
+  return {
+    ...o,
+    leftMarqueeImages: (o.leftMarqueeImages ?? []).filter((u) => !isHiddenImage(u)),
+    rightMarqueeImages: (o.rightMarqueeImages ?? []).filter((u) => !isHiddenImage(u)),
+    bgImage: isHiddenImage(o.bgImage) ? "" : o.bgImage,
+  };
+}
+
+export async function readPublicOffer(region: Region): Promise<OfferContent> {
+  return withoutHiddenImages(await readOffer(region));
+}
+
+export async function readPublicOfferAll(): Promise<OfferFile> {
+  const file = await readFile();
+  return { gulf: withoutHiddenImages(file.gulf), europe: withoutHiddenImages(file.europe) };
 }

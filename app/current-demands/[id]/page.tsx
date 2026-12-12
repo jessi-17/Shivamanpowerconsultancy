@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { breadcrumbJsonLd } from "../../_lib/breadcrumb";
 import { readPublicDemands } from "../../api/admin/demands/store";
-import { readOfferAll } from "../../api/admin/offer/store";
+import { readPublicOfferAll } from "../../api/admin/offer/store";
 import DemandDetailClient from "./DemandDetailClient";
 
 export const dynamic = "force-dynamic";
@@ -81,7 +81,7 @@ export default async function DemandDetailPage({
   if (!demand) notFound();
 
   const otherDemands = allDemands.filter((d) => d.id !== demand.id);
-  const offerFile = await readOfferAll();
+  const offerFile = await readPublicOfferAll();
   const region = EUROPEAN_COUNTRIES.has(demand.country) ? "europe" : "gulf";
   const offer = offerFile[region];
 

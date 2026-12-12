@@ -12,9 +12,8 @@ import FlagIcon from "./FlagIcon";
    ============================================================ */
 
 const visaStamps = [
-  { img: "/WhatsApp Image 2026-05-09 at 5.07.07 PM (15).jpeg", name: "Vijay K.", country: "Dubai", flag: "🇦🇪", month: "May 2026", type: "Work Visa" },
+  { img: "/WhatsApp Image 2026-05-09 at 5.07.07 PM (15).jpeg", name: "Narinder P.", country: "Romania", flag: "🇷🇴", month: "May 2026", type: "Work Permit" },
   { img: "/WhatsApp Image 2026-05-09 at 5.07.07 PM (5).jpeg", name: "Manjit S.", country: "Poland", flag: "🇵🇱", month: "May 2026", type: "Work Permit" },
-  { img: "/WhatsApp Image 2026-05-09 at 5.07.06 PM.jpeg", name: "Narinder P.", country: "Romania", flag: "🇷🇴", month: "Apr 2026", type: "Work Visa" },
   { img: "/WhatsApp Image 2026-05-09 at 5.07.07 PM (8).jpeg", name: "Harpreet S.", country: "Saudi Arabia", flag: "🇸🇦", month: "Apr 2026", type: "Iqama" },
   { img: "/WhatsApp Image 2026-05-09 at 5.04.42 PM.jpeg", name: "Sukhdev S.", country: "Bulgaria", flag: "🇧🇬", month: "Apr 2026", type: "Work Visa" },
   { img: "/WhatsApp Image 2026-05-09 at 5.07.07 PM (11).jpeg", name: "Jaspreet S.", country: "Qatar", flag: "🇶🇦", month: "Mar 2026", type: "QID Approval" },
