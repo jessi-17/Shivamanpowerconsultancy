@@ -2,7 +2,7 @@ import { head } from "@vercel/blob";
 import fs from "fs";
 import path from "path";
 import { readState, writeState, hasDb } from "../../../_lib/contentStore";
-import { isHiddenImage } from "../../../_lib/hiddenContent";
+import { isHiddenImage, publicImageUrl } from "../../../_lib/hiddenContent";
 
 const BLOB_PATH = "data/offer.json";
 const SEED_PATH = path.join(process.cwd(), "app/_lib/data/offer.json");
@@ -138,14 +138,15 @@ export async function readOfferAll(): Promise<OfferFile> {
   return readFile();
 }
 
-/* Public pages only: the same data without hidden images. Never use these in
-   /admin: admin saves write the whole file back. */
+/* Public pages only: the same data without hidden images, and with blurred
+   copies in place of visa posters. Never use these in /admin: admin saves
+   write the whole file back. */
 function withoutHiddenImages(o: OfferContent): OfferContent {
   return {
     ...o,
-    leftMarqueeImages: (o.leftMarqueeImages ?? []).filter((u) => !isHiddenImage(u)),
-    rightMarqueeImages: (o.rightMarqueeImages ?? []).filter((u) => !isHiddenImage(u)),
-    bgImage: isHiddenImage(o.bgImage) ? "" : o.bgImage,
+    leftMarqueeImages: (o.leftMarqueeImages ?? []).filter((u) => !isHiddenImage(u)).map(publicImageUrl),
+    rightMarqueeImages: (o.rightMarqueeImages ?? []).filter((u) => !isHiddenImage(u)).map(publicImageUrl),
+    bgImage: isHiddenImage(o.bgImage) ? "" : publicImageUrl(o.bgImage),
   };
 }
 
