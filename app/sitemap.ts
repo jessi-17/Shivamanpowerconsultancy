@@ -134,12 +134,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       images: [img("factory-worker-jobs-dubai-uae.jpg")],
     },
     {
-      url: `${baseUrl}/jobs/usa`,
-      changeFrequency: "weekly",
-      priority: 0.9,
-      images: [img("usa-h2b-jobs-indian-workers.webp"), img("usa-h2b-visa-services-nakodar.webp")],
-    },
-    {
       url: `${baseUrl}/nakodar`,
       changeFrequency: "monthly",
       priority: 0.9,
@@ -206,12 +200,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       images: [img("shiva-manpower-nakodar-office-punjab.webp")],
     },
     {
-      url: `${baseUrl}/visa/usa-h2b`,
-      changeFrequency: "weekly",
-      priority: 0.9,
-      images: [img("usa-h2b-jobs-indian-workers.webp"), img("usa-h2b-visa-services-nakodar.webp")],
-    },
-    {
       url: `${baseUrl}/employers`,
       changeFrequency: "monthly",
       priority: 0.9,
@@ -261,12 +249,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly",
       priority: 0.7,
       images: [img("carousel 2.webp")],
-    },
-    {
-      url: `${baseUrl}/services/h2b-visa-processing`,
-      changeFrequency: "weekly",
-      priority: 0.9,
-      images: [img("usa-h2b-jobs-indian-workers.webp"), img("usa-h2b-visa-services-nakodar.webp")],
     },
     {
       url: `${baseUrl}/guides`,

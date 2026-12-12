@@ -21,6 +21,14 @@ const nextConfig: NextConfig = {
   compress: true,
   poweredByHeader: false,
 
+  // The USA pages were taken down at the owner's request (2026-12-12): send old
+  // links and Google results to the closest live page.
+  redirects: async () => [
+    { source: "/jobs/usa", destination: "/current-demands", permanent: true },
+    { source: "/visa/usa-h2b", destination: "/services", permanent: true },
+    { source: "/services/h2b-visa-processing", destination: "/services", permanent: true },
+  ],
+
   // Vercel edge caching + security headers
   headers: async () => [
     {

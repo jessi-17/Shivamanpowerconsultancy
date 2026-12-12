@@ -9,7 +9,6 @@ const countries = [
   { name: "UAE (Dubai)", sub: "Construction & hospitality", image: "/UAE.jpg", href: "/jobs/uae" },
   { name: "Saudi Arabia", sub: "Engineering & trades", image: "/saudi-arabia-jobs-shiva-manpower.webp", href: "/jobs/saudi-arabia" },
   { name: "Qatar", sub: "Oil & gas, services", image: "/Rectangle 4.webp", href: "/jobs/qatar" },
-  { name: "USA", sub: "Seasonal work · H-2B visa", image: "/usa-h2b-jobs-indian-workers.webp", href: "/jobs/usa" },
   { name: "Poland", sub: "Manufacturing", image: "/poland-jobs-shiva-manpower.webp", href: "/jobs/poland" },
   { name: "Romania", sub: "Warehouse & logistics", image: "/romania-jobs-shiva-manpower.webp", href: "/jobs/romania" },
   { name: "Croatia", sub: "Construction & industry", image: "/Rectangle 3.webp", href: "/visa/croatia" },
