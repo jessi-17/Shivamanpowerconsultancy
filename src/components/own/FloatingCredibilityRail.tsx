@@ -7,7 +7,6 @@ import Image from "next/image";
 const images = [
   "/WhatsApp Image 2026-05-09 at 5.04.42 PM.jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.06 PM.jpeg",
-  "/WhatsApp Image 2026-05-09 at 5.07.06 PM (2).jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.07 PM.jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.07 PM (2).jpeg",
   "/WhatsApp Image 2026-05-09 at 5.07.07 PM (5).jpeg",

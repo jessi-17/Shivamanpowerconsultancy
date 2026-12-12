@@ -291,8 +291,6 @@ function DeployedTicker({ feed = deployedFeed }: { feed?: typeof deployedFeed })
    3. AIRPORT / DEPARTURE PHOTOS
    ============================================================ */
 const airportPhotos = [
-  { img: "/WhatsApp Image 2026-05-09 at 5.07.06 PM (1).jpeg", name: "Vijay K.", to: "Dubai", flag: "🇦🇪" },
-  { img: "/WhatsApp Image 2026-05-09 at 5.07.06 PM (2).jpeg", name: "Manjit S.", to: "Warsaw", flag: "🇵🇱" },
   { img: "/WhatsApp Image 2026-05-09 at 5.07.06 PM (3).jpeg", name: "Harpreet S.", to: "Riyadh", flag: "🇸🇦" },
   { img: "/WhatsApp Image 2026-05-09 at 5.07.07 PM.jpeg", name: "Narinder P.", to: "Bucharest", flag: "🇷🇴" },
   { img: "/WhatsApp Image 2026-05-09 at 5.07.07 PM (1).jpeg", name: "Karamjit S.", to: "Kuwait City", flag: "🇰🇼" },
