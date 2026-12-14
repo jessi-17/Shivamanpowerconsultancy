@@ -260,6 +260,10 @@ export default function PrivacyPolicyPage() {
                   conversion measurement
                 </li>
                 <li>
+                  <strong>Enjay IT Solutions Ltd</strong> — Sangam CRM
+                  (managing enquiries) and Sandesh Chat (WhatsApp messages)
+                </li>
+                <li>
                   <strong>Gallabox</strong> — WhatsApp chat widget
                 </li>
               </ul>

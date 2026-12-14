@@ -1,52 +1,7 @@
 import { NextResponse, after } from "next/server";
 import { insertLead } from "../../_lib/db";
 import { pushLeadToSangam } from "../../_lib/sangam";
-
-async function sendWhatsApp(phone: string, yourname: string) {
-  const apiKey = process.env.GALLABOX_API_KEY;
-  const channelId = process.env.GALLABOX_CHANNEL_ID;
-
-  if (!apiKey || !channelId) {
-    console.warn("Gallabox credentials not configured, skipping WhatsApp");
-    return;
-  }
-
-  let formattedPhone = phone.replace(/[\s\-()]/g, "");
-  if (formattedPhone.startsWith("0")) {
-    formattedPhone = "91" + formattedPhone.slice(1);
-  } else if (!formattedPhone.startsWith("+") && !formattedPhone.startsWith("91")) {
-    formattedPhone = "91" + formattedPhone;
-  }
-  formattedPhone = formattedPhone.replace("+", "");
-
-  const res = await fetch("https://server.gallabox.com/devapi/messages/whatsapp", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "apiKey": apiKey,
-      "apiSecret": process.env.GALLABOX_API_SECRET || "",
-    },
-    body: JSON.stringify({
-      channelId,
-      channelType: "whatsapp",
-      recipient: {
-        name: yourname,
-        phone: formattedPhone,
-      },
-      whatsapp: {
-        type: "text",
-        text: {
-          body: `Hi ${yourname}! 👋\n\nThank you for reaching out to *Shiva Travel & Manpower Consultants*! 🌍\n\nWe have received your inquiry and our team will connect with you shortly.\n\nFor immediate assistance, feel free to call us at +91 98148-20432.\n\nWarm regards,\nShiva Travel & Manpower Consultants\nNakodar, Punjab`,
-        },
-      },
-    }),
-  });
-
-  if (!res.ok) {
-    const err = await res.text();
-    console.error("Gallabox WhatsApp error:", err);
-  }
-}
+import { sendWelcomeWhatsApp } from "../../_lib/sandesh";
 
 export async function POST(req: Request) {
   try {
@@ -78,9 +33,12 @@ export async function POST(req: Request) {
       if (!r.ok && !r.skipped) console.error("[sangam] push failed (non-blocking):", r.error);
     });
 
+    // WhatsApp "we got your enquiry" template through Sandesh Chat. Off until
+    // SANDESH_TEMPLATE_WELCOME names an approved template.
     if (phone) {
-      await sendWhatsApp(phone, yourname).catch((err) => {
-        console.error("WhatsApp send failed (non-blocking):", err);
+      after(async () => {
+        const w = await sendWelcomeWhatsApp({ phone, name: yourname, interest });
+        if (!w.ok) console[w.skipped ? "warn" : "error"]("[sandesh] welcome WhatsApp not sent:", w.error);
       });
     }
 
