@@ -32,12 +32,10 @@ export const MAPS_URL = `https://www.google.com/maps/dir/?api=1&destination=${en
   ADDRESS_FULL + ", India"
 )}`;
 
-// One WhatsApp number, one button label, everywhere on the page.
-const WA_NUMBER = "919815358832";
+// One WhatsApp number, one button label, everywhere on the page. The links use
+// the site's fixed pre-filled texts (src/lib/whatsapp.ts) so the chatbot starts.
+export { waLink } from "@/lib/whatsapp";
 export const WA_LABEL = "WhatsApp us";
-export function waLink(message = "Hi, I want to work abroad. My trade is: ") {
-  return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`;
-}
 
 // Google Business Profile — keep in step with the real listing (and app/layout.tsx JSON-LD).
 export const RATING = "4.7";

@@ -5,6 +5,7 @@ import { breadcrumbJsonLd } from "../_lib/breadcrumb";
 import PageHero from "@/components/own/PageHero";
 import NumberedProcess from "@/components/own/NumberedProcess";
 import ShaderCTA from "@/components/own/ShaderCTA";
+import { waLink } from "@/lib/whatsapp";
 
 const Testimonials = dynamic(() => import("@/components/own/Testimonials"));
 const ClientVideos = dynamic(() => import("@/components/own/ClientVideos"));
@@ -219,7 +220,7 @@ export default function SuccessStories() {
           highlight="success story"
           description="Your global career is just one application away. Join thousands of successful candidates who trusted Punjab's most reliable manpower agency."
           primaryCta={{ label: "Apply Now — It's Free", href: "/contactus" }}
-          secondaryCta={{ label: "Request Callback on WhatsApp", href: "https://wa.me/919815358832" }}
+          secondaryCta={{ label: "Request Callback on WhatsApp", href: waLink("general") }}
         />
       </main>
     </>

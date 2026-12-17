@@ -7,6 +7,7 @@ import { gsap, ScrollTrigger } from "@/lib/gsap";
 import { useIsMobile } from "@/hooks/useIsMobile";
 
 import { quickLinks, visaServices, immigrationServices, workPermits, destinations, serviceAreas, socials } from "./footerLinks";
+import { waLink } from "@/lib/whatsapp";
 
 export default function Footer() {
   const m = useIsMobile();
@@ -348,7 +349,7 @@ export default function Footer() {
 
               <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 8 }}>
                 <Icon icon="mdi:whatsapp" width={16} style={{ color: "#64748b", flexShrink: 0 }} />
-                <a href="https://wa.me/919815358832" target="_blank" rel="noopener noreferrer" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "#64748b", textDecoration: "none" }}>
+                <a href={waLink("general")} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "#64748b", textDecoration: "none" }}>
                   +91 98153-58832 <span style={{ fontSize: 11, color: "#94a3b8" }}>(WhatsApp)</span>
                 </a>
               </div>

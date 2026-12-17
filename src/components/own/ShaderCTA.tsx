@@ -4,6 +4,7 @@ import { Suspense, useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useIsMobile } from "@/hooks/useIsMobile";
+import { waLink } from "@/lib/whatsapp";
 
 /* ============================================================
    ShaderCTA — premium final CTA section with animated 3D
@@ -40,7 +41,7 @@ export default function ShaderCTA({
   highlight,
   description,
   primaryCta = { label: "Book Free Consultation", href: "/contactus" },
-  secondaryCta = { label: "Speak on WhatsApp", href: "https://wa.me/919815358832" },
+  secondaryCta = { label: "Speak on WhatsApp", href: waLink("general") },
 }: ShaderCTAProps) {
   const m = useIsMobile();
   const [mounted, setMounted] = useState(false);

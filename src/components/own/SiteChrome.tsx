@@ -8,8 +8,8 @@ import FloatingCTA from "@/components/own/FloatingCTA";
 import MobilePageEnhancer from "@/components/own/MobilePageEnhancer";
 
 // Homepage redesign preview: the regular footer and cookie banner, but no
-// lead popup / floating CTA bar / bottom enhancer (the Gallabox WhatsApp
-// bubble stays as the single floating action).
+// lead popup / floating CTA bar / bottom enhancer (the WhatsApp button from
+// WhatsAppWidget, mounted in app/layout.tsx, stays as the single floating action).
 const SIMPLE_CHROME_PATHS = ["/homedemo"];
 
 const NO_CHROME_PATHS = ["/offer", "/current-demands", "/admin"];

@@ -52,7 +52,7 @@ export default function Faq() {
           </h2>
           <p className={styles.lead}>
             Still unsure?{" "}
-            <a className={styles.redLink} href={waLink("Hi, I have a question about working abroad.")} target="_blank" rel="noopener noreferrer">
+            <a className={styles.redLink} href={waLink("question")} target="_blank" rel="noopener noreferrer">
               Ask us on WhatsApp
             </a>{" "}
             &mdash; a real person replies.

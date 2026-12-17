@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useIsMobile } from "@/hooks/useIsMobile";
 import SlimHero from "@/components/own/SlimHero";
+import { topicForCountry, waLink } from "@/lib/whatsapp";
 
 /* ------------------------------------------------------------------ */
 /*  Salary data by country & job category                              */
@@ -270,7 +271,7 @@ export default function SalaryCalculator() {
                 </p>
                 <div style={{ display: "flex", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
                   <a
-                    href={`https://wa.me/919815358832?text=${encodeURIComponent(`Hi, I used your salary calculator. I'm interested in ${job} jobs in ${country}. Please share current openings.`)}`}
+                    href={waLink(topicForCountry(country))}
                     target="_blank" rel="noopener noreferrer"
                     style={{
                       display: "inline-flex", alignItems: "center", gap: 8,

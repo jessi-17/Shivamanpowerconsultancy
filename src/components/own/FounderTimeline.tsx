@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { gsap } from "@/lib/gsap";
 import { useIsMobile } from "@/hooks/useIsMobile";
+import { waLink } from "@/lib/whatsapp";
 
 const milestones = [
   { year: "2002", title: "Journey Started" },
@@ -100,7 +101,7 @@ export default function FounderTimeline() {
             {/* CTA: meet the founder / WhatsApp */}
             <div style={{ display: "flex", gap: 8, marginTop: 4, flexWrap: "wrap", justifyContent: "center", maxWidth: "100%" }}>
               <a
-                href="https://wa.me/919815358832?text=Hi%2C%20I%27d%20like%20to%20speak%20with%20Mr.%20Tarsem%20Lal%20about%20overseas%20jobs"
+                href={waLink("question")}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

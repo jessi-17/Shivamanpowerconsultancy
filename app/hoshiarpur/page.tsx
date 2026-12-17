@@ -7,6 +7,7 @@ import Testimonials from "@/components/own/Testimonials";
 import StatsRibbon from "@/components/own/StatsRibbon";
 import CityTrustGrid from "@/components/own/CityTrustGrid";
 import PageHero from "@/components/own/PageHero";
+import { waLink } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
   title: { absolute: "Manpower Consultancy & Travel Agent near Hoshiarpur" },
@@ -235,7 +236,7 @@ export default function HoshiarpurPage() {
               <a href="tel:+919814820432" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "#ffffff", color: "#001f5d", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
                 Call +91 98148-20432
               </a>
-              <a href="https://wa.me/919815358832" target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "transparent", border: "1.5px solid rgba(255,255,255,0.25)", color: "#fff", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
+              <a href={waLink("general")} target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "transparent", border: "1.5px solid rgba(255,255,255,0.25)", color: "#fff", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
                 WhatsApp Us
               </a>
             </div>

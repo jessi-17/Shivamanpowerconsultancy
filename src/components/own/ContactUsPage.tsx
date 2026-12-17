@@ -6,6 +6,7 @@ import { useIsMobile } from "@/hooks/useIsMobile";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import UnifiedContactForm, { type ContactFormPrefill } from "@/components/own/UnifiedContactForm";
 import StatsRibbon from "@/components/own/StatsRibbon";
+import { waLink } from "@/lib/whatsapp";
 
 function FormPrefillReader({ onPrefill }: { onPrefill: (patch: ContactFormPrefill) => void }) {
   const searchParams = useSearchParams();
@@ -449,7 +450,7 @@ export default function ContactUsPage() {
             </h3>
             {/* WhatsApp */}
             <a
-              href="https://wa.me/919815358832"
+              href={waLink("general")}
               target="_blank"
               rel="noopener noreferrer"
               style={{

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useIsMobile } from "@/hooks/useIsMobile";
 import FlagIcon from "./FlagIcon";
+import { waLink } from "@/lib/whatsapp";
 
 /* ============================================================
    Desktop-only proof sections for the /services page.
@@ -208,7 +209,7 @@ export function VerifiedPlacementsWall() {
             </p>
           </div>
           <a
-            href="https://wa.me/919815358832?text=Hi%2C%20I%27d%20like%20to%20verify%20a%20recent%20placement"
+            href={waLink("question")}
             target="_blank"
             rel="noopener noreferrer"
             style={{

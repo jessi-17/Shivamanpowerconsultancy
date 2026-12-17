@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import gsap from "gsap";
 import { useModalA11y } from "@/hooks/useModalA11y";
+import { useBottomInset } from "@/hooks/useBottomInset";
 
 export default function CookieBanner() {
   const [visible, setVisible] = useState(false);
@@ -54,6 +55,8 @@ export default function CookieBanner() {
   };
 
   useModalA11y(visible, containerRef, handleReject);
+  // Lets the WhatsApp button move up above the banner on small screens.
+  useBottomInset("cookie-banner", containerRef, { gap: 24, active: visible });
 
   if (!visible) return null;
 

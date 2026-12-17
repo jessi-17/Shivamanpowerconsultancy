@@ -1,3 +1,5 @@
+import { waLink } from "@/lib/whatsapp";
+
 // Link lists shared by Footer and the /homedemo CompactFooter.
 
 export const quickLinks = [
@@ -74,5 +76,5 @@ export const socials = [
   { icon: "mdi:facebook", href: "https://www.facebook.com/shivatravelnakodar/", label: "Facebook" },
   { icon: "mdi:instagram", href: "https://www.instagram.com/shiva.travels.consultants/", label: "Instagram" },
   { icon: "mdi:youtube", href: "https://www.youtube.com/@ShivaTravelNakodar", label: "YouTube" },
-  { icon: "mdi:whatsapp", href: "https://wa.me/919815358832", label: "WhatsApp" },
+  { icon: "mdi:whatsapp", href: waLink("general"), label: "WhatsApp" },
 ];

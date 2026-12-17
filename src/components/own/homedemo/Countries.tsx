@@ -15,8 +15,6 @@ const countries = [
   { name: "Rest of Europe", sub: "Skilled & semi-skilled", image: "/Rectangle 2.webp", href: "/jobs/europe" },
 ];
 
-const TRADE_MESSAGE = "Hi, I'm looking for a job abroad. My trade is: ";
-
 /** The homepage's way into jobs: pick a country (the hero's "Find jobs" button lands here). */
 export default function Countries() {
   return (
@@ -52,7 +50,7 @@ export default function Countries() {
         <p className={styles.afterGrid}>
           Also <Link href="/visa/kuwait">Kuwait</Link>, Oman and <Link href="/visa/bahrain">Bahrain</Link>.{" "}
           <Link href="/current-demands">See all current job openings</Link>. Don&rsquo;t see your trade?{" "}
-          <a className={styles.redLink} href={waLink(TRADE_MESSAGE)} target="_blank" rel="noopener noreferrer">
+          <a className={styles.redLink} href={waLink("general")} target="_blank" rel="noopener noreferrer">
             Tell us on WhatsApp <ArrowRight size={15} aria-hidden="true" />
           </a>
         </p>

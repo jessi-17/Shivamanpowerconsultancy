@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import { waLink } from "@/lib/whatsapp";
 
 /* ============================================================
    MobilePageEnhancer
@@ -29,7 +30,7 @@ export default function MobilePageEnhancer() {
         title="Have a question? Ask Mr. Tarsem directly."
         sub="Founder of Shiva Travel & Manpower Consultants. He personally replies to every WhatsApp."
         ctaLabel="Message on WhatsApp"
-        href="https://wa.me/919815358832?text=Hi%2C%20I%20have%20a%20question%20about%20overseas%20jobs"
+        href={waLink("question")}
         variant="primary"
         avatar={{ src: "/founder.webp", name: "Mr. Tarsem Lal", role: "Founder, since 2002" }}
       />

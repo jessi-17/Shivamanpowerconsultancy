@@ -1,3 +1,7 @@
+// The ".ts" ending lets scripts/backfill-sangam.mjs load this file straight in
+// Node, which doesn't fill in missing file endings.
+import { toWhatsAppNumber } from "./sandesh.ts";
+
 const SANGAM_COUNTRY_OPTIONS = new Set([
   "Europe", "Romania", "Gulf", "Bahrain", "Kuwait", "Oman", "Qatar", "Saudi", "UAE",
   "Poland", "Malaysia", "Hungary", "Bulgaria", "Croatia", "Serbia", "Kazakhstan",
@@ -137,7 +141,12 @@ async function sendLeadToSangam(input: SangamLeadInput): Promise<SangamPushResul
   const { first, last } = splitName(input.name);
   const firstName = (input.firstName ?? first).trim();
   const lastName = (input.lastName ?? last).trim() || firstName || "Unknown";
-  const phone = normalizePhone(input.phone);
+  // Same format as the Sandesh WhatsApp chatbot: country code + number, digits
+  // only (e.g. 919815358832; a bare 10-digit number is taken as Indian). Then
+  // Sangam's duplicate check matches a person whether they came from the website
+  // or WhatsApp, and Sangam can WhatsApp them. Anything that isn't a usable
+  // number is kept as typed (minus spaces and dashes) so nothing is lost.
+  const phone = toWhatsAppNumber(input.phone) ?? normalizePhone(input.phone);
   const country = normalizeCountry(input.country);
 
   const fields: Record<string, string | number> = {};

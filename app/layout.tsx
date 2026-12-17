@@ -8,6 +8,7 @@ import FloatingRailMount from "@/components/own/FloatingRailMount";
 import PostHogProvider from "@/components/own/PostHogProvider";
 import PostHogPageView from "@/components/own/PostHogPageView";
 import IconifyProxy from "@/components/own/IconifyProxy";
+import WhatsAppWidget from "@/components/own/WhatsAppWidget";
 import "./global.css";
 
 const manrope = Manrope({
@@ -244,7 +245,6 @@ export default function RootLayout({
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#000c2f" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-        <link rel="dns-prefetch" href="https://waw.gallabox.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <script
           type="application/ld+json"
@@ -268,6 +268,8 @@ export default function RootLayout({
             <FloatingRailMount />
           </div>
           <SiteChrome />
+          {/* Our own WhatsApp button (no third-party script); hidden on /admin. */}
+          <WhatsAppWidget />
           <Analytics />
         </PostHogProvider>
 
@@ -324,60 +326,6 @@ export default function RootLayout({
             }
 
             window.addEventListener('cookie-consent-accepted', loadAnalytics);
-          `}
-        </Script>
-
-        {/* Gallabox WhatsApp — defer until first user interaction or 8s idle to keep INP low */}
-        <Script id="gallabox-whatsapp" strategy="afterInteractive">
-          {`
-            (function () {
-              // Never load the public WhatsApp widget on admin pages.
-              if (window.location.pathname.indexOf("/admin") === 0) return;
-              var loaded = false;
-              function loadGallabox() {
-                if (loaded) return;
-                // Re-check on deferred fire too — handles SPA nav to /admin after script registered listeners.
-                if (window.location.pathname.indexOf("/admin") === 0) return;
-                loaded = true;
-                window.gbwawc = {
-                  url: "https://waw.gallabox.com",
-                  options: {
-                    waId: "919815358832",
-                    siteName: "Shiva Travel & Manpower Consultants Nakodar",
-                    siteTag: "Usually replies within minutes",
-                    siteLogo: "https://shivatravelconsultant.in/logo.jpg",
-                    widgetPosition: "RIGHT",
-                    welcomeMessage: "Welcome to Shiva Travel & Manpower Consultants Nakodar! How can we help you today?",
-                    brandColor: "#25D366",
-                    messageText: "Hi, I'd like to know more about overseas job opportunities",
-                    replyOptions: ["Gulf Jobs Info", "Europe Jobs Info", "Visa Process", "Current Openings"],
-                    version: "v1",
-                    widgetPositionMarginX: 16,
-                    widgetPositionMarginY: 16,
-                  },
-                };
-                var s = document.createElement("script");
-                s.async = true;
-                s.src = "https://waw.gallabox.com/whatsapp-widget.min.js";
-                document.head.appendChild(s);
-                cleanup();
-              }
-              var events = ["scroll", "mousemove", "touchstart", "keydown"];
-              function cleanup() {
-                events.forEach(function (e) {
-                  window.removeEventListener(e, loadGallabox, { passive: true });
-                });
-              }
-              events.forEach(function (e) {
-                window.addEventListener(e, loadGallabox, { passive: true, once: true });
-              });
-              // Fallback: load on idle / after 8s so widget appears for completely passive viewers
-              if ("requestIdleCallback" in window) {
-                window.requestIdleCallback(loadGallabox, { timeout: 8000 });
-              } else {
-                setTimeout(loadGallabox, 8000);
-              }
-            })();
           `}
         </Script>
       </body>

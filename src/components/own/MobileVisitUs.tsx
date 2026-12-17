@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { waLink } from "@/lib/whatsapp";
 
 /* ============================================================
    Mobile-only "Visit Us" office card.
@@ -220,7 +221,7 @@ export default function MobileVisitUs() {
               Call
             </a>
             <a
-              href={`https://wa.me/${PHONE_WA}?text=Hi%2C%20I%27d%20like%20to%20visit%20your%20office%20for%20a%20free%20consultation`}
+              href={waLink("question")}
               target="_blank"
               rel="noopener noreferrer"
               style={{

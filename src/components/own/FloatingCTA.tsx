@@ -1,9 +1,14 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
+import { useBottomInset } from "@/hooks/useBottomInset";
+import { waLink } from "@/lib/whatsapp";
 
 export default function FloatingCTA() {
   const [show, setShow] = useState(false);
+  const barRef = useRef<HTMLDivElement>(null);
+  // Lets the WhatsApp button move up above this bar while it shows.
+  useBottomInset("cta-bar", barRef, { active: show });
 
   useEffect(() => {
     const handleScroll = () => {
@@ -18,6 +23,7 @@ export default function FloatingCTA() {
 
   return (
     <div
+      ref={barRef}
       className="floating-cta-bar"
       style={{
         position: "fixed",
@@ -59,7 +65,7 @@ export default function FloatingCTA() {
 
       {/* WhatsApp */}
       <a
-        href="https://wa.me/919815358832?text=Hi%2C%20I%27m%20interested%20in%20overseas%20job%20opportunities"
+        href={waLink("general")}
         target="_blank"
         rel="noopener noreferrer"
         style={{

@@ -9,6 +9,7 @@ import SidePosterRails from "@/components/own/SidePosterRails";
 import DemandsTicker from "@/components/own/DemandsTicker";
 import PageHero from "@/components/own/PageHero";
 import NumberedProcess from "@/components/own/NumberedProcess";
+import { waLink } from "@/lib/whatsapp";
 
 export const dynamic = "force-dynamic";
 
@@ -127,7 +128,7 @@ export default async function CurrentDemands() {
 
               <div style={{ flex: "0 0 auto", display: "flex", gap: 16, flexWrap: "wrap", position: "relative" }}>
                 <a
-                  href="https://wa.me/919815358832"
+                  href={waLink("general")}
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{
@@ -185,7 +186,7 @@ export default async function CurrentDemands() {
               <Link href="/contactus" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "#ffffff", color: "#001f5d", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
                 Start Your Application
               </Link>
-              <a href="https://wa.me/919815358832" target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "transparent", border: "1.5px solid rgba(255,255,255,0.25)", color: "#fff", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
+              <a href={waLink("general")} target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "transparent", border: "1.5px solid rgba(255,255,255,0.25)", color: "#fff", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
                 Speak with a Consultant
               </a>
             </div>

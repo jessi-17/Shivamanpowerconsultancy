@@ -103,7 +103,12 @@ export async function POST(req: Request) {
         phone: data.phone,
         country: data.country,
         description: `[Employer Inquiry]\nCompany: ${data.companyName}\n\nRequirements:\n${data.message}`,
-        leadSource: "Web Site",
+        // Its own Lead Source, so Sangam's candidate WhatsApp workflows can leave
+        // employers out (they need a "Lead Source is not Employer Enquiry"
+        // condition). The value must exist in Sangam's Lead Source dropdown; if
+        // Sangam rejects it, sangam.ts still saves the lead but with the source
+        // moved into the description.
+        leadSource: "Employer Enquiry",
       }),
     ]);
 

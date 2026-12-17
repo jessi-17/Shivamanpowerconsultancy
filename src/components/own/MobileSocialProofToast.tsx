@@ -67,8 +67,8 @@ export default function MobileSocialProofToast() {
         bottom: 16,
         left: 16,
         zIndex: 50,
-        maxWidth: "calc(100vw - 32px)",
-        width: 280,
+        // Stops short of the WhatsApp button on the right (16 + 56 + 16 + 16 px).
+        width: "min(280px, calc(100vw - 104px))",
         pointerEvents: visible ? "auto" : "none",
         opacity: visible ? 1 : 0,
         transform: visible ? "translateY(0) scale(1)" : "translateY(20px) scale(0.95)",

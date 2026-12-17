@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useIsMobile } from "@/hooks/useIsMobile";
 import SlimHero from "@/components/own/SlimHero";
+import { waLink } from "@/lib/whatsapp";
 
 const faqs = [
   {
@@ -317,7 +318,7 @@ export default function FAQPage() {
               }}
             >
               <a
-                href="https://wa.me/919815358832"
+                href={waLink("question")}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{

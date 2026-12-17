@@ -5,6 +5,7 @@ import PortalCardsSection from "@/components/own/PortalCardsSection";
 import TrustBar from "@/components/own/TrustBar";
 import SubmissionToast from "@/components/own/SubmissionToast";
 import { breadcrumbJsonLd } from "./_lib/breadcrumb";
+import { waLink } from "@/lib/whatsapp";
 
 // Lazy load all below-fold components — only HeroSection + TrustBar load immediately
 const LocalCTA = dynamic(() => import("@/components/own/LocalCTA"));
@@ -109,7 +110,7 @@ export default function Home() {
         title="Get yours stamped next."
         sub="Free 5-minute eligibility check on WhatsApp. No fees to ask."
         ctaLabel="Check my eligibility"
-        href="https://wa.me/919815358832?text=Hi%2C%20I%20just%20saw%20your%20approved%20visas.%20I%27d%20like%20to%20check%20my%20eligibility."
+        href={waLink("general")}
         variant="whatsapp"
       />
       <div className="desktop-only">
@@ -124,7 +125,7 @@ export default function Home() {
         title="Tell us your skill — we'll match it."
         sub="Mr. Tarsem personally reviews every enquiry that comes through the website."
         ctaLabel="Message Mr. Tarsem"
-        href="https://wa.me/919815358832?text=Hi%2C%20I%27d%20like%20advice%20on%20which%20country%20suits%20my%20skills"
+        href={waLink("general")}
         variant="primary"
         avatar={{ src: "/founder.webp", name: "Mr. Tarsem Lal", role: "Founder, since 2002" }}
       />

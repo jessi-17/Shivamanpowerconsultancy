@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useId, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import posthog from "posthog-js";
 import { useLeadFormSubmit } from "@/hooks/useLeadFormSubmit";
@@ -51,6 +51,26 @@ interface UnifiedContactFormProps {
   requireEmail?: boolean;
 }
 
+/** "Gulf" / "Europe" (as Sangam expects), or "" for anything else. */
+function normalizeRegion(value?: string | null): string {
+  const v = (value || "").trim().toLowerCase();
+  return REGION_OPTIONS.find((r) => r.toLowerCase() === v) ?? "";
+}
+
+function initialForm(prefill?: ContactFormPrefill) {
+  return {
+    yourname: prefill?.yourname || "",
+    phone: prefill?.phone || "",
+    email: prefill?.email || "",
+    interest: normalizeRegion(prefill?.interest),
+    trade: prefill?.trade || "",
+    experience: prefill?.experience || "",
+    message: prefill?.message || "",
+    // "Send me job updates on WhatsApp" starts ticked (owner's choice, 2026-12-15).
+    whatsappUpdates: true,
+  };
+}
+
 export default function UnifiedContactForm({
   prefill,
   source,
@@ -61,20 +81,34 @@ export default function UnifiedContactForm({
   compact = false,
   requireEmail = false,
 }: UnifiedContactFormProps) {
-  const [form, setForm] = useState({
-    yourname: prefill?.yourname || "",
-    phone: prefill?.phone || "",
-    email: prefill?.email || "",
-    interest: prefill?.interest || "",
-    trade: prefill?.trade || "",
-    experience: prefill?.experience || "",
-    message: prefill?.message || "",
-  });
+  const [form, setForm] = useState(() => initialForm(prefill));
+  const [regionError, setRegionError] = useState(false);
+  const regionGroupRef = useRef<HTMLDivElement>(null);
+  const ids = useId();
   const utmRef = useRef<string[]>([]);
   const { status, submit } = useLeadFormSubmit("/api/submit-form");
 
+  // Some pages learn the prefill after the form is on screen (the contact page
+  // reads ?interest= from the URL), so apply prefill changes as they arrive.
+  const prefillKey = JSON.stringify(prefill ?? {});
+  useEffect(() => {
+    const p = JSON.parse(prefillKey) as ContactFormPrefill;
+    const patch: ContactFormPrefill = {};
+    for (const [k, v] of Object.entries(p) as [keyof ContactFormPrefill, string | undefined][]) {
+      if (v) patch[k] = k === "interest" ? normalizeRegion(v) : v;
+    }
+    if (Object.keys(patch).length) setForm((f) => ({ ...f, ...patch }));
+  }, [prefillKey]);
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+
+    // Gulf / Europe decides which WhatsApp updates the lead gets, so it's required.
+    if (!normalizeRegion(form.interest)) {
+      setRegionError(true);
+      regionGroupRef.current?.querySelector("button")?.focus();
+      return;
+    }
 
     const tagBits: string[] = [];
     if (contextTag) tagBits.push(contextTag);
@@ -98,7 +132,8 @@ export default function UnifiedContactForm({
             ...posthogContext,
           });
         }
-        setForm({ yourname: "", phone: "", email: "", interest: "", trade: "", experience: "", message: "" });
+        // Back to the page's own defaults (e.g. the ad page's region), not blanks.
+        setForm(initialForm(JSON.parse(prefillKey) as ContactFormPrefill));
         onSuccess?.();
       },
     });
@@ -202,22 +237,35 @@ export default function UnifiedContactForm({
         </select>
       </div>
 
-      {/* Interested In — Gulf / Europe */}
+      {/* Interested In — Gulf / Europe (required) */}
       <div>
-        <label style={labelStyle}>Interested In</label>
-        <div style={{ display: "flex", gap: 12 }}>
+        <span id={`${ids}-region`} style={labelStyle}>Interested In</span>
+        <div
+          ref={regionGroupRef}
+          role="radiogroup"
+          aria-labelledby={`${ids}-region`}
+          aria-required="true"
+          aria-invalid={regionError || undefined}
+          aria-describedby={regionError ? `${ids}-region-error` : undefined}
+          style={{ display: "flex", gap: 12 }}
+        >
           {REGION_OPTIONS.map((region) => {
             const selected = form.interest === region;
             return (
               <button
                 key={region}
                 type="button"
-                onClick={() => setForm({ ...form, interest: region })}
+                role="radio"
+                aria-checked={selected}
+                onClick={() => {
+                  setForm({ ...form, interest: region });
+                  setRegionError(false);
+                }}
                 style={{
                   flex: 1,
                   padding: compact ? "12px" : "14px",
                   backgroundColor: selected ? "#0052dc" : "#f8f9ff",
-                  border: `1.5px solid ${selected ? "#0052dc" : "rgba(0,0,0,0.06)"}`,
+                  border: `1.5px solid ${selected ? "#0052dc" : regionError ? "#dc2626" : "rgba(0,0,0,0.06)"}`,
                   borderRadius: 10,
                   fontFamily: "var(--font-body)",
                   fontSize: 14,
@@ -232,6 +280,15 @@ export default function UnifiedContactForm({
             );
           })}
         </div>
+        {regionError && (
+          <p
+            id={`${ids}-region-error`}
+            role="alert"
+            style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "#dc2626", margin: "6px 0 0" }}
+          >
+            Please choose Gulf or Europe so we can send you the right jobs.
+          </p>
+        )}
       </div>
 
       {/* Experience */}
@@ -265,6 +322,35 @@ export default function UnifiedContactForm({
           onBlur={onBlur}
         />
       </div>
+
+      {/* WhatsApp opt-in (Meta needs it before marketing templates). The answer
+          goes into the Sangam description as "Job updates on WhatsApp: Yes/No". */}
+      <label
+        style={{
+          display: "flex",
+          alignItems: "flex-start",
+          gap: 10,
+          padding: "12px 14px",
+          backgroundColor: "#f1faf4",
+          borderRadius: 10,
+          cursor: "pointer",
+        }}
+      >
+        <input
+          type="checkbox"
+          checked={form.whatsappUpdates}
+          onChange={(e) => setForm({ ...form, whatsappUpdates: e.target.checked })}
+          style={{ width: 18, height: 18, margin: "1px 0 0", flexShrink: 0, accentColor: "#25D366", cursor: "pointer" }}
+        />
+        <span style={{ fontFamily: "var(--font-body)", lineHeight: 1.4 }}>
+          <span style={{ display: "block", fontSize: 14, fontWeight: 600, color: "var(--on-surface)" }}>
+            Send me job updates on WhatsApp
+          </span>
+          <span style={{ display: "block", fontSize: 12, color: "#64748b", marginTop: 2 }}>
+            New job openings and success stories. Reply STOP any time to stop them.
+          </span>
+        </span>
+      </label>
 
       {/* Submit */}
       <button
@@ -306,7 +392,7 @@ export default function UnifiedContactForm({
       )}
 
       <p style={{ fontFamily: "var(--font-body)", fontSize: 11, color: "#94a3b8", textAlign: "center" }}>
-        By submitting, you agree to be contacted by our team.
+        By submitting, you agree that our team may call you or reply on WhatsApp about your enquiry.
       </p>
       <FormStatus status={status} successText="Inquiry sent. We will contact you soon." />
     </form>

@@ -5,6 +5,7 @@ import { breadcrumbJsonLd } from "../../_lib/breadcrumb";
 import SalaryCalcCTA from "@/components/own/SalaryCalcCTA";
 import PageHero from "@/components/own/PageHero";
 import FlagIcon from "@/components/own/FlagIcon";
+import { waLink } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
   title: { absolute: "Jobs in Europe | Poland, Romania, Croatia Work Opportunities" },
@@ -306,7 +307,7 @@ export default function JobsInEurope() {
               <Link href="/contactus" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "#ffffff", color: "#1e3a5f", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
                 Contact Us
               </Link>
-              <a href="https://wa.me/919815358832" target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "transparent", border: "1.5px solid rgba(255,255,255,0.25)", color: "#fff", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
+              <a href={waLink("europe")} target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "transparent", border: "1.5px solid rgba(255,255,255,0.25)", color: "#fff", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
                 WhatsApp Us
               </a>
             </div>

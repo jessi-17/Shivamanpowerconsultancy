@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { waLink } from "@/lib/whatsapp";
 
 const SITE_URL = "https://shivatravelconsultant.in";
 const LAST_UPDATED = "30 April 2026";
@@ -263,9 +264,6 @@ export default function PrivacyPolicyPage() {
                   <strong>Enjay IT Solutions Ltd</strong> — Sangam CRM
                   (managing enquiries) and Sandesh Chat (WhatsApp messages)
                 </li>
-                <li>
-                  <strong>Gallabox</strong> — WhatsApp chat widget
-                </li>
               </ul>
             </li>
             <li>
@@ -355,7 +353,8 @@ export default function PrivacyPolicyPage() {
             </li>
             <li>
               <strong>Withdraw consent</strong> — for any processing based on
-              your consent, including marketing emails and cookie tracking.
+              your consent, including marketing emails, job updates on WhatsApp
+              (reply STOP at any time) and cookie tracking.
             </li>
             <li>
               <strong>Object or restrict processing</strong> — for example, ask
@@ -432,7 +431,7 @@ export default function PrivacyPolicyPage() {
             <li>
               <strong>WhatsApp:</strong>{" "}
               <a
-                href="https://wa.me/919815358832"
+                href={waLink("question")}
                 target="_blank"
                 rel="noopener noreferrer"
               >

@@ -1,10 +1,11 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { useIsMobile } from "@/hooks/useIsMobile";
 import Image from "next/image";
 import gsap from "gsap";
 import HeroCredibilityCarousel from "@/components/own/HeroCredibilityCarousel";
+import { waLink } from "@/lib/whatsapp";
 
 export default function HeroSection() {
   const m = useIsMobile();
@@ -345,7 +346,7 @@ export default function HeroSection() {
           </p>
 
           {/* Quick Inquiry Form */}
-          <HeroInquiryForm />
+          <HeroWhatsAppChoices />
         </div>
 
         {/* Right — credibility carousel */}
@@ -355,26 +356,19 @@ export default function HeroSection() {
   );
 }
 
-function HeroInquiryForm() {
-  const m = useIsMobile();
-  const [name, setName] = useState("");
-  const [status, setStatus] = useState<"idle" | "success">("idle");
+// Two WhatsApp links with fixed pre-filled texts (src/lib/whatsapp.ts), so the
+// Sandesh chatbot starts. It asks for the visitor's name itself, so there is no
+// name box here any more.
+const HERO_CHOICES: { topic: "gulf" | "europe"; label: string }[] = [
+  { topic: "gulf", label: "Gulf jobs" },
+  { topic: "europe", label: "Europe jobs" },
+];
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    const cleanName = name.trim();
-    if (!cleanName) return;
-    const message = `Hi, I'm ${cleanName}. I'm interested in overseas jobs.`;
-    const whatsappUrl = `https://wa.me/919815358832?text=${encodeURIComponent(message)}`;
-    window.open(whatsappUrl, "_blank");
-    setStatus("success");
-    setName("");
-    setTimeout(() => setStatus("idle"), 3000);
-  };
+function HeroWhatsAppChoices() {
+  const m = useIsMobile();
 
   return (
-    <form
-      onSubmit={handleSubmit}
+    <div
       className="hero-animate"
       style={{
         display: "flex",
@@ -389,69 +383,50 @@ function HeroInquiryForm() {
         marginTop: 8,
       }}
     >
-      <input
-        type="text"
-        placeholder="Your name — we'll WhatsApp you"
-        value={name}
-        onChange={(e) => setName(e.target.value)}
-        required
+      <p
         style={{
-          flex: m ? "1 1 100%" : "1 1 0",
-          minWidth: 0,
-          padding: m ? "12px 14px" : "14px 16px",
-          backgroundColor: "rgba(255,255,255,0.08)",
-          border: "1.5px solid rgba(255,255,255,0.12)",
-          borderRadius: 10,
+          flex: m ? "1 1 100%" : "1 1 auto",
+          margin: 0,
           fontFamily: "var(--font-body)",
           fontSize: 14,
-          color: "#fff",
-          outline: "none",
-          transition: "border-color 150ms",
-        }}
-        onFocus={(e) => { e.currentTarget.style.borderColor = "#60a5fa"; }}
-        onBlur={(e) => { e.currentTarget.style.borderColor = "rgba(255,255,255,0.12)"; }}
-      />
-
-      <button
-        type="submit"
-        style={{
-          flex: m ? "1 1 100%" : "0 0 auto",
-          padding: "14px 24px",
-          backgroundColor: status === "success" ? "#16a34a" : "#0052dc",
-          color: "#fff",
-          fontFamily: "var(--font-display)",
-          fontSize: m ? 14 : 15,
-          fontWeight: 700,
-          border: "none",
-          borderRadius: 10,
-          cursor: "pointer",
-          transition: "all 150ms cubic-bezier(0.16,1,0.3,1)",
-          whiteSpace: "nowrap",
-          minWidth: "fit-content",
-          boxShadow: status === "success"
-            ? "0 0 20px rgba(22,163,74,0.5), 0 0 40px rgba(22,163,74,0.25)"
-            : "0 0 20px rgba(0,82,220,0.5), 0 0 40px rgba(0,82,220,0.25)",
-          display: "inline-flex",
-          alignItems: "center",
-          gap: 8,
-          justifyContent: "center",
-        }}
-        onMouseEnter={(e) => {
-          if (status === "idle") {
-            e.currentTarget.style.transform = "translateY(-2px)";
-            e.currentTarget.style.boxShadow = "0 0 25px rgba(0,82,220,0.65), 0 0 50px rgba(0,82,220,0.35)";
-          }
-        }}
-        onMouseLeave={(e) => {
-          e.currentTarget.style.transform = "translateY(0)";
-          e.currentTarget.style.boxShadow = "0 0 20px rgba(0,82,220,0.5), 0 0 40px rgba(0,82,220,0.25)";
+          lineHeight: 1.4,
+          color: "rgba(255,255,255,0.85)",
         }}
       >
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347" />
-        </svg>
-        {status === "success" ? "Opening WhatsApp..." : "Send on WhatsApp"}
-      </button>
-    </form>
+        Chat with us on WhatsApp:
+      </p>
+      {HERO_CHOICES.map((c) => (
+        <a
+          key={c.topic}
+          href={waLink(c.topic)}
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{
+            flex: m ? "1 1 0" : "0 0 auto",
+            display: "inline-flex",
+            alignItems: "center",
+            justifyContent: "center",
+            gap: 8,
+            padding: "13px 20px",
+            backgroundColor: "#25D366",
+            color: "#0b1c30",
+            fontFamily: "var(--font-display)",
+            fontSize: m ? 14 : 15,
+            fontWeight: 700,
+            borderRadius: 10,
+            textDecoration: "none",
+            whiteSpace: "nowrap",
+            transition: "transform 150ms cubic-bezier(0.16,1,0.3,1)",
+          }}
+          onMouseEnter={(e) => { e.currentTarget.style.transform = "translateY(-2px)"; }}
+          onMouseLeave={(e) => { e.currentTarget.style.transform = "translateY(0)"; }}
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+          </svg>
+          {c.label}
+        </a>
+      ))}
+    </div>
   );
 }

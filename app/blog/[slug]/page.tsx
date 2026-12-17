@@ -7,6 +7,7 @@ import Article from "./_components/Article";
 import { renderMarkdown } from "./_lib/markdown";
 import { extractHowToSteps } from "./_lib/extractSteps";
 import "./article.css";
+import { waLink } from "@/lib/whatsapp";
 
 const SITE = "https://shivatravelconsultant.in";
 const AUTHOR_NAME = "Tarsem Lal";
@@ -660,7 +661,7 @@ export default async function BlogPostPage({
                 Call Us Now
               </a>
               <a
-                href="https://wa.me/919815358832"
+                href={waLink("general")}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={ctaBtnStyle("#22c55e")}

@@ -8,6 +8,7 @@ import VsThemComparison from "@/components/own/VsThemComparison";
 import EmployerLogoWall from "@/components/own/EmployerLogoWall";
 import EditorialTimeline from "@/components/own/EditorialTimeline";
 import IndiaNetworkMap from "@/components/own/IndiaNetworkMap";
+import { waLink } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
   title: { absolute: "Best Govt-Licensed Manpower Consultancy in Punjab | About Us" },
@@ -285,7 +286,7 @@ export default function AboutUs() {
               <Link href="/contactus" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "#ffffff", color: "#001f5d", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
                 Start Your Application
               </Link>
-              <a href="https://wa.me/919815358832" target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "transparent", border: "1.5px solid rgba(255,255,255,0.25)", color: "#fff", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
+              <a href={waLink("general")} target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", padding: "16px 36px", backgroundColor: "transparent", border: "1.5px solid rgba(255,255,255,0.25)", color: "#fff", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 700, borderRadius: 50, textDecoration: "none" }}>
                 Speak with a Consultant
               </a>
             </div>
